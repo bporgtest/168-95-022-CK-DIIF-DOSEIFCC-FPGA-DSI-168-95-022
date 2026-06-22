@@ -1,0 +1,38 @@
+ ** Message System Log
+ ** Database: 
+ ** Date:   Tue Jun 20 10:42:19 2006
+
+
+****************
+Macro Parameters
+****************
+
+Name                            : mux04x10
+Family                          : ProASIC3
+Output Format                   : VHDL
+Type                            : Multiplexor
+Sel0                            : Active High
+Sel1                            : Active High
+Sel2                            : Active High
+Sel3                            : Active High
+Sel4                            : None
+Sel5                            : None
+Output Bus Width                : 4
+No Of Input Buses               : 10
+Placement Info                  : yes
+
+*************
+Fanin Control
+*************
+
+Signal      Buffering   Max Load   Signal Width
+------      ---------   --------   ------------
+Sel0          Auto         6
+Sel1          Auto         6
+Sel2          Auto         6
+Sel3          Auto         6
+
+Written VHDL netlist to C:/Actelprj/test05/smartgen\mux04x10\mux04x10.vhd.
+
+ ** Log Ended:   Tue Jun 20 10:42:19 2006
+

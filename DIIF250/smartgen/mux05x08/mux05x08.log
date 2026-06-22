@@ -1,0 +1,37 @@
+ ** Message System Log
+ ** Database: 
+ ** Date:   Mon Jul 24 09:21:40 2006
+
+
+****************
+Macro Parameters
+****************
+
+Name                            : mux05x08
+Family                          : ProASIC3
+Output Format                   : VHDL
+Type                            : Multiplexor
+Sel0                            : Active High
+Sel1                            : Active High
+Sel2                            : Active High
+Sel3                            : None
+Sel4                            : None
+Sel5                            : None
+Output Bus Width                : 5
+No Of Input Buses               : 8
+Placement Info                  : yes
+
+*************
+Fanin Control
+*************
+
+Signal      Buffering   Max Load   Signal Width
+------      ---------   --------   ------------
+Sel0          Auto         6
+Sel1          Auto         6
+Sel2          Auto         6
+
+Written VHDL netlist to C:/Actelprj/test05/smartgen\mux05x08\mux05x08.vhd.
+
+ ** Log Ended:   Mon Jul 24 09:21:41 2006
+

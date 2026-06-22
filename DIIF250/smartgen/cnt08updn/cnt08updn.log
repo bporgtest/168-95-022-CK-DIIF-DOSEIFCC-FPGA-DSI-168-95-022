@@ -1,0 +1,38 @@
+ ** Message System Log
+ ** Database: 
+ ** Date:   Fri Mar 09 10:40:17 2007
+
+
+****************
+Macro Parameters
+****************
+
+Name                            : cnt08updn
+Family                          : ProASIC3
+Output Format                   : VHDL
+Type                            : Linear
+Variation                       : Compact
+Async Clear                     : Active High
+Async Preset                    : None
+Sync Load                       : None
+Count Enable                    : Active High
+Clock                           : Rising
+Terminal Count                  : None
+Updown                          : Active High
+Width                           : 8
+Direction                       : Up/Down
+
+*************
+Fanin Control
+*************
+
+Signal      Buffering   Max Load   Signal Width
+------      ---------   --------   ------------
+Aclr          Auto         8
+Clock         None                      1
+Updown        Auto         6
+
+Written VHDL netlist to C:/Actelprj/test05/smartgen\cnt08updn\cnt08updn.vhd.
+
+ ** Log Ended:   Fri Mar 09 10:40:17 2007
+

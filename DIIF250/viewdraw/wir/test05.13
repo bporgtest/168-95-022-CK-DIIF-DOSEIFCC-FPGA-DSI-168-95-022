@@ -1,0 +1,180 @@
+| Wirelist created using version 5.2.
+V 5.2
+DESIGN_MAY_CONTAIN_RIPPERS__RECOMPILATION_AND_RELINKING_WITH_RIPPER_VERSION_OF_VIEWBASE_REQUIRED
+K No_License_Check test05
+DW test05
+SA @DATETIME=3-8-2012_12:53 
+AS actelcells:and2 LEVEL=HARD
+AS actelcells:and2 TF=AND2.TIM
+AS actelcells:and2 PINORDER=A B Y
+AP actelcells:and2 1 PINTYPE=IN
+AP actelcells:and2 2 PINTYPE=IN
+AP actelcells:and2 3 PINTYPE=OUT
+AS actelcells:or3 LEVEL=HARD
+AS actelcells:or3 TF=OR3.TIM
+AS actelcells:or3 PINORDER=A B C Y
+AP actelcells:or3 1 PINTYPE=IN
+AP actelcells:or3 2 PINTYPE=IN
+AP actelcells:or3 3 PINTYPE=IN
+AP actelcells:or3 4 PINTYPE=OUT
+AS actelcells:inv LEVEL=HARD
+AS actelcells:inv TF=INV.TIM
+AS actelcells:inv PINORDER=A Y
+AP actelcells:inv 1 PINTYPE=IN
+AP actelcells:inv 2 PINTYPE=OUT
+AS actelcells:dfn1 LEVEL=HARD
+AS actelcells:dfn1 TF=DF1B.TIM
+AS actelcells:dfn1 PINORDER=CLK D Q
+AP actelcells:dfn1 1 PINTYPE=IN
+AP actelcells:dfn1 2 PINTYPE=IN
+AP actelcells:dfn1 3 PINTYPE=OUT
+AS actelcells:or2 LEVEL=HARD
+AS actelcells:or2 TF=OR2.TIM
+AS actelcells:or2 PINORDER=A B Y
+AP actelcells:or2 1 PINTYPE=IN
+AP actelcells:or2 2 PINTYPE=IN
+AP actelcells:or2 3 PINTYPE=OUT
+AS actelcells:and3 LEVEL=HARD
+AS actelcells:and3 TF=AND3.TIM
+AS actelcells:and3 PINORDER=A B C Y
+AP actelcells:and3 1 PINTYPE=IN
+AP actelcells:and3 2 PINTYPE=IN
+AP actelcells:and3 3 PINTYPE=IN
+AP actelcells:and3 4 PINTYPE=OUT
+AS cnt08updn DEVICE=CNT08UPDN
+AS cnt08updn VHDLFILE=C:\Actelprj\test05\smartgen\cnt08updn\cnt08updn.vhd
+AS cnt08updn VHDL=CNT08UPDN
+AS cnt08updn ACCEL=VANTAGE
+AS cnt08updn VHDL_IMPORT_IEEE$STDLOGIC_ARITH=PACKGE
+AS cnt08updn VHDL_IMPORT_IEEE$STDLOGIC_1164=PACKGE
+AS cnt08updn VHDL_IMPORT_IEEE=LIBRARY
+AS cnt08updn PINORDER=ENABLE ACLR UPDOWN CLOCK Q[7:0]
+AP cnt08updn 1 PINTYPE=IN
+AP cnt08updn 1 VHDL_TYPE=STD_LOGIC
+AP cnt08updn 2 PINTYPE=IN
+AP cnt08updn 2 VHDL_TYPE=STD_LOGIC
+AP cnt08updn 3 PINTYPE=IN
+AP cnt08updn 3 VHDL_TYPE=STD_LOGIC
+AP cnt08updn 4 PINTYPE=IN
+AP cnt08updn 4 VHDL_TYPE=STD_LOGIC
+AP cnt08updn 5 PINTYPE=OUT
+AP cnt08updn 5 VHDL_TYPE=STD_LOGIC_VECTOR
+AS actelcells:buff LEVEL=HARD
+AS actelcells:buff TF=BUFF.TIM
+AS actelcells:buff PINORDER=A Y
+AP actelcells:buff 1 PINTYPE=IN
+AP actelcells:buff 2 PINTYPE=OUT
+AN B1ST[7:0] VLBUSISONSHEET=13
+AN B2ST[7:0] VLBUSISONSHEET=13
+AN B3ST[7:0] VLBUSISONSHEET=13
+AN B4ST[7:0] VLBUSISONSHEET=13
+G GND
+M actelcells:and2 $13I172
+I $13I172 actelcells:and2 BCLKOUT $13N201 BSTR4 
+M actelcells:or3 $13I174
+I $13I174 actelcells:or3 $13N193 $13N192 $13N191 $13N202 
+M actelcells:and2 $13I177
+I $13I177 actelcells:and2 $13N202 BDNEN B4STB 
+M actelcells:inv $13I180
+I $13I180 actelcells:inv $13N196 $13N198 
+M actelcells:dfn1 $13I181
+I $13I181 actelcells:dfn1 $13N14 $13N190 $13N196 
+M actelcells:or3 $13I184
+I $13I184 actelcells:or3 B4ST4 B4ST3 B4ST2 $13N192 
+M actelcells:or3 $13I185
+I $13I185 actelcells:or3 B4ST7 B4ST6 B4ST5 $13N193 
+M actelcells:or2 $13I186
+I $13I186 actelcells:or2 B4ST1 B4ST0 $13N191 
+M actelcells:and3 $13I187
+I $13I187 actelcells:and3 $13N190 $13N198 $13N14 B4STA 
+M cnt08updn $13I188
+I $13I188 cnt08updn $13N195 GND $13N14 BCLK B4ST[7:0] 
+M actelcells:dfn1 $13I189
+I $13I189 actelcells:dfn1 $13N14 CHIN4 $13N190 
+M actelcells:and2 $13I135
+I $13I135 actelcells:and2 BCLKOUT $13N164 BSTR3 
+M actelcells:or3 $13I137
+I $13I137 actelcells:or3 $13N156 $13N155 $13N154 $13N165 
+M actelcells:inv $13I143
+I $13I143 actelcells:inv $13N159 $13N161 
+M actelcells:dfn1 $13I144
+I $13I144 actelcells:dfn1 $13N14 $13N153 $13N159 
+M actelcells:or3 $13I147
+I $13I147 actelcells:or3 B3ST4 B3ST3 B3ST2 $13N155 
+M actelcells:or3 $13I148
+I $13I148 actelcells:or3 B3ST7 B3ST6 B3ST5 $13N156 
+M actelcells:or2 $13I149
+I $13I149 actelcells:or2 B3ST1 B3ST0 $13N154 
+M actelcells:and3 $13I150
+I $13I150 actelcells:and3 $13N153 $13N161 $13N14 B3STA 
+M cnt08updn $13I151
+I $13I151 cnt08updn $13N158 GND $13N14 BCLK B3ST[7:0] 
+M actelcells:dfn1 $13I152
+I $13I152 actelcells:dfn1 $13N14 CHIN3 $13N153 
+M actelcells:and2 $13I98
+I $13I98 actelcells:and2 BCLKOUT $13N127 BSTR2 
+M actelcells:or3 $13I100
+I $13I100 actelcells:or3 $13N119 $13N118 $13N117 $13N128 
+M actelcells:and2 $13I103
+I $13I103 actelcells:and2 $13N128 BDNEN $13N123 
+M actelcells:or2 $13I104
+I $13I104 actelcells:or2 $13N123 $13N105 $13N121 
+M actelcells:inv $13I106
+I $13I106 actelcells:inv $13N122 $13N124 
+M actelcells:dfn1 $13I107
+I $13I107 actelcells:dfn1 $13N14 $13N116 $13N122 
+M actelcells:or3 $13I110
+I $13I110 actelcells:or3 B2ST4 B2ST3 B2ST2 $13N118 
+M actelcells:or3 $13I111
+I $13I111 actelcells:or3 B2ST7 B2ST6 B2ST5 $13N119 
+M actelcells:or2 $13I112
+I $13I112 actelcells:or2 B2ST1 B2ST0 $13N117 
+M actelcells:and3 $13I113
+I $13I113 actelcells:and3 $13N116 $13N124 $13N14 $13N105 
+M cnt08updn $13I114
+I $13I114 cnt08updn $13N121 GND $13N14 BCLK B2ST[7:0] 
+M actelcells:dfn1 $13I115
+I $13I115 actelcells:dfn1 $13N14 CHIN2 $13N116 
+M actelcells:dfn1 $13I19
+I $13I19 actelcells:dfn1 $13N14 CHIN1 $13N40 
+M cnt08updn $13I21
+I $13I21 cnt08updn $13N18 GND $13N14 BCLK B1ST[7:0] 
+M actelcells:and3 $13I30
+I $13I30 actelcells:and3 $13N40 $13N15 $13N14 $13N28 
+M actelcells:or2 $13I31
+I $13I31 actelcells:or2 B1ST1 B1ST0 $13N39 
+M actelcells:or3 $13I32
+I $13I32 actelcells:or3 B1ST7 B1ST6 B1ST5 $13N34 
+M actelcells:or3 $13I33
+I $13I33 actelcells:or3 B1ST4 B1ST3 B1ST2 $13N38 
+M actelcells:dfn1 $13I23
+I $13I23 actelcells:dfn1 $13N14 $13N40 $13N17 
+M actelcells:inv $13I24
+I $13I24 actelcells:inv $13N17 $13N15 
+M actelcells:or2 $13I26
+I $13I26 actelcells:or2 $13N16 $13N28 $13N18 
+M actelcells:and2 $13I27
+I $13I27 actelcells:and2 $13N49 BDNEN $13N16 
+M actelcells:or3 $13I37
+I $13I37 actelcells:or3 $13N34 $13N38 $13N39 $13N49 
+M actelcells:and2 $13I48
+I $13I48 actelcells:and2 BCLKOUT $13N52 BSTR1 
+M actelcells:dfn1 $13I25
+I $13I25 actelcells:dfn1 $13N20 $13N49 $13N52 
+M actelcells:dfn1 $13I92
+I $13I92 actelcells:dfn1 $13N20 $13N128 $13N127 
+M actelcells:dfn1 $13I129
+I $13I129 actelcells:dfn1 $13N20 $13N165 $13N164 
+M actelcells:dfn1 $13I166
+I $13I166 actelcells:dfn1 $13N20 $13N202 $13N201 
+M actelcells:buff $13I41
+I $13I41 actelcells:buff BCLK2 $13N14 
+M actelcells:and2 $13I45
+I $13I45 actelcells:and2 BDNEN BCLK $13N20 
+M actelcells:and2 $13I140
+I $13I140 actelcells:and2 $13N165 BDNEN B3STB 
+M actelcells:or2 $13I141
+I $13I141 actelcells:or2 B3STB B3STA $13N158 
+M actelcells:or2 $13I178
+I $13I178 actelcells:or2 B4STB B4STA $13N195 
+EW

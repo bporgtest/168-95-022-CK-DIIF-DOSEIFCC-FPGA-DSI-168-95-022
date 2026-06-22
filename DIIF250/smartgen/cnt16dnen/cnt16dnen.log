@@ -1,0 +1,37 @@
+ ** Message System Log
+ ** Database: 
+ ** Date:   Sun Jun 11 15:35:06 2006
+
+
+****************
+Macro Parameters
+****************
+
+Name                            : cnt16dnen
+Family                          : ProASIC3
+Output Format                   : VHDL
+Type                            : Linear
+Variation                       : Compact
+Async Clear                     : None
+Async Preset                    : None
+Sync Load                       : Active High
+Count Enable                    : Active High
+Clock                           : Rising
+Terminal Count                  : Active High
+Updown                          : None
+Width                           : 16
+Direction                       : Down
+
+*************
+Fanin Control
+*************
+
+Signal      Buffering   Max Load   Signal Width
+------      ---------   --------   ------------
+Sload         Auto         6
+Clock         None                      1
+
+Written VHDL netlist to C:/Actelprj/test02/smartgen\cnt16dnen\cnt16dnen.vhd.
+
+ ** Log Ended:   Sun Jun 11 15:35:07 2006
+

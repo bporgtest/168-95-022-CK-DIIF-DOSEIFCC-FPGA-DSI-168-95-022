@@ -1,0 +1,401 @@
+@E
+@ 
+#
+#
+#
+# Created by Synplify VHDL Compiler version 1.0, Build 094R from Synplicity, Inc.
+# Copyright 1994-2007 Synplicity, Inc. , All rights reserved.
+# Synthesis Netlist written on Thu Nov 29 09:43:07 2007
+#
+#
+#OPTIONS:"|-top|work.cnt04dnen|-fixsmult|-nram|-autosm|-autosm|-fid2|-sharing|on|-encrypt|-ui|-lite|-ram|-ignore_undefined_lib|-ll|2000|-lib|work"
+#CUR:"C:\\Libero81\\Synplify\\Synplify_90A1\\bin\\c_vhdl.exe":1189732594
+#CUR:"C:\\Libero81\\Synplify\\Synplify_90A1\\lib\\vhd\\location.map":1189801628
+#CUR:"C:\\Libero81\\Synplify\\Synplify_90A1\\lib\\vhd\\std.vhd":1159469734
+#CUR:"C:\\Actelprj\\DIIF250\\smartgen\\cnt04dnen\\cnt04dnen.vhd":1150145371
+#CUR:"C:\\Actelprj\\DIIF250\\smartgen\\cnt04dnen\\cnt04dnen.vhd":1150145371
+#CUR:"C:\\Libero81\\Synplify\\Synplify_90A1\\lib\\vhd\\std1164.vhd":1152842460
+#CUR:"C:\\Libero81\\Synplify\\Synplify_90A1\\lib\\proasic\\proasic3.vhd":1188233516
+f "C:\Libero81\Synplify\Synplify_90A1\lib\vhd\std.vhd"; # file 0
+af .is_vhdl 1;
+f "C:\Actelprj\DIIF250\smartgen\cnt04dnen\cnt04dnen.vhd"; # file 1
+af .is_vhdl 1;
+f "C:\Libero81\Synplify\Synplify_90A1\lib\vhd\std1164.vhd"; # file 2
+af .is_vhdl 1;
+f "C:\Libero81\Synplify\Synplify_90A1\lib\proasic\proasic3.vhd"; # file 3
+af .is_vhdl 1;
+@E
+@ 
+ftell;
+@E@MR@.d:4:4.4.j:4:4.4bdRs#FNHROdhdm)RM#$_NLDOL	_F
+G;N3PRCCG0sDMNR
+4;N3PRHE#P84DR;P
+NR#3H_8PED;R4
+RNP3HFsolhNChR"m")d;P
+NR$3#M#_kCLsLR
+4;N3PR#_$MD_HLODCDR
+4;N#PR$LM_D	NO_GLFR
+4;
+@HR@.d:4:4c4.n:4:4c4qnRR
+q;N3HRs_0DFosHMCNlR""q;
+
+
+
+@HR@.d:4:464.n:4:464AnRR
+A;N3HRs_0DFosHMCNlR""A;
+
+
+
+@HR@.d:4:4n4.n:4:4n4BnRR
+B;N3HRs_0DFosHMCNlR""B;
+
+
+
+@FR@.d:4:4(4.6:4:4(4Y6RR
+Y;N3HRs_0DFosHMCNlR""Y;H
+NR$3#MF_MNH##oCMlM40R;R
+b@:@j4::44R:.0CskRk0sCsR0k
+C;b@R@j::44::4.NRVDR#CV#NDCNRVD;#C
+@bR@.d:4:4c4.n:4:4c48nRORRYYy;
+---------------------------------@-
+ ftell;
+@E@MR@.d:.:4(4.j:.:4(4b.Rs#FNHROdmR)d#_$MLODN	F_LGN;
+PCR3Gs0CMRND4N;
+PHR3#8PED;R4
+RNP3_H#PDE8R
+4;N3PRFosHhCNlR)"md
+";N3PR#_$Mks#CL4LR;P
+NR$3#MH_DLC_OD4DR;P
+NRM#$_NLDOL	_F4GR;
+
+
+
+@HR@.d:.:4g4.n:.:4g4qnRR
+q;N3HRs_0DFosHMCNlR""q;
+
+
+
+@HR@.d:.:.j4.n:.:.j4AnRR
+A;N3HRs_0DFosHMCNlR""A;
+
+
+
+@HR@.d:.:.44.n:.:.44BnRR
+B;N3HRs_0DFosHMCNlR""B;
+
+
+
+@FR@.d:.:..4.6:.:..4Y6RR
+Y;N3HRs_0DFosHMCNlR""Y;H
+NR$3#MF_MNH##oCMlM40R;R
+b@:@j4::44R:.0CskRk0sCsR0k
+C;b@R@j::44::4.NRVDR#CV#NDCNRVD;#C
+@bR@.d:.:4g4.n:.:4g48nRORRYYy;
+---------------------------------@-
+ ftell;
+@E@MR@4d:d:(c44j:d:(c4bdRs#FNHROd74whRM#$_NLDOL	_F
+G;N3PRCCG0sDMNR
+4;N3PRHE#P84DR;P
+NR#3H_8PED;R4
+RNP3HFsolhNC7R"w"h4;P
+NR$3#M#_kCLsLR
+4;N3PR#_$MD_HLODCDR
+4;N#PR$LM_D	NO_GLFR
+4;
+@HR@4d:d:(n4d:4(4n:R77R;H
+NR03sDs_FHNoMl"CR7
+";
+@HR@4d:d:((4d:4(d(:RiBpRiBp;H
+NR03sDs_FHNoMl"CRB"pi;
+
+
+
+@FR@4d:d:(U4d:4(4U:RTTR;H
+NR03sDs_FHNoMl"CRT
+";N3HR#_$MM#FN#MHol0CMR
+4;b@R@j::44::4.sR0k0CRsRkC0Csk;R
+b@:@j4::44R:.V#NDCNRVDR#CV#NDCb;
+Rd@@:(4dn::44nd(:84RORRTTy;
+---------------------------------@-
+ ftell;
+@E@MR@4d:g:g444j:g:g44b.Rs#FNHROdvRX.#_$MLODN	F_LGN;
+PCR3Gs0CMRND4N;
+PHR3#8PED;R4
+RNP3_H#PDE8R
+4;N3PRFosHhCNlRX"v.
+";N3PR#_$Mks#CL4LR;P
+NR$3#MH_DLC_OD4DR;P
+NRM#$_NLDOL	_F4GR;
+
+
+
+@HR@4d:g:gd44n:g:gd4qnRR
+q;N3HRs_0DFosHMCNlR""q;
+
+
+
+@HR@4d:g:gc44n:g:gc41nRR
+1;N3HRs_0DFosHMCNlR""1;
+
+
+
+@HR@4d:g:g644n:g:g64AnRR
+A;N3HRs_0DFosHMCNlR""A;
+
+
+
+@FR@4d:g:gn446:g:gn4Y6RR
+Y;N3HRs_0DFosHMCNlR""Y;H
+NR$3#MF_MNH##oCMlM40R;R
+b@:@j4::44R:.0CskRk0sCsR0k
+C;b@R@j::44::4.NRVDR#CV#NDCNRVD;#C
+@bR@4d:g:gd44n:g:gd48nRORRYYy;
+---------------------------------@-
+ ftell;
+@E@MR@.d:(:((4.j:(:((4bcRs#FNHROdX)hm.$R#MD_LN_O	L;FG
+RNP30CGCNsMD;R4
+RNP3PH#ER8D4N;
+PHR3#E_P84DR;P
+NRs3FHNohl"CRX)hm.
+";N3PR#_$Mks#CL4LR;P
+NR$3#MH_DLC_OD4DR;P
+NRM#$_NLDOL	_F4GR;
+
+
+
+@HR@.d:(:(g4.n:(:(g4qnRR
+q;N3HRs_0DFosHMCNlR""q;
+
+
+
+@HR@.d:(:Uj4.n:(:Uj4AnRR
+A;N3HRs_0DFosHMCNlR""A;
+
+
+
+@FR@.d:(:U44.6:(:U44Y6RR
+Y;N3HRs_0DFosHMCNlR""Y;H
+NR$3#MF_MNH##oCMlM40R;R
+b@:@j4::44R:.0CskRk0sCsR0k
+C;b@R@j::44::4.NRVDR#CV#NDCNRVD;#C
+@bR@.d:(:(g4.n:(:(g48nRORRYYy;
+---------------------------------@-
+ ftell;
+@E@MR@4d:g:.g44j:g:.g4b.Rs#FNHROdQRhe#_$MLODN	F_LGN;
+PCR3Gs0CMRND4N;
+PHR3#8PED;R4
+RNP3_H#PDE8R
+4;N3PRFosHhCNlRh"Qe
+";N3PR#_$Mks#CL4LR;P
+NR$3#MH_DLC_OD4DR;P
+NRM#$_NLDOL	_F4GR;
+
+
+
+@HR@4d:g:d444n:g:d44qnRR
+q;N3HRs_0DFosHMCNlR""q;
+
+
+
+@FR@4d:g:d.446:g:d.4Y6RR
+Y;N3HRs_0DFosHMCNlR""Y;H
+NR$3#MF_MNH##oCMlM40R;R
+b@:@j4::44R:.0CskRk0sCsR0k
+C;b@R@j::44::4.NRVDR#CV#NDCNRVD;#C
+@bR@4d:g:d444n:g:d448nRORRYYy;
+---------------------------------@-
+ ftell;
+@E@MR@.d:j:UU4.j:j:UU4bdRs#FNHROdh.m)RM#$_NLDOL	_F
+G;N3PRCCG0sDMNR
+4;N3PRHE#P84DR;P
+NR#3H_8PED;R4
+RNP3HFsolhNChR"m").;P
+NR$3#M#_kCLsLR
+4;N3PR#_$MD_HLODCDR
+4;N#PR$LM_D	NO_GLFR
+4;
+@HR@.d:j:gj4.n:j:gj4qnRR
+q;N3HRs_0DFosHMCNlR""q;
+
+
+
+@HR@.d:j:g44.n:j:g44AnRR
+A;N3HRs_0DFosHMCNlR""A;
+
+
+
+@FR@.d:j:g.4.6:j:g.4Y6RR
+Y;N3HRs_0DFosHMCNlR""Y;H
+NR$3#MF_MNH##oCMlM40R;R
+b@:@j4::44R:.0CskRk0sCsR0k
+C;b@R@j::44::4.NRVDR#CV#NDCNRVD;#C
+@bR@.d:j:gj4.n:j:gj48nRORRYYy;
+---------------------------------@-
+ ftell;
+@E@MR@.d:U:4.4.j:U:4.4bdRs#FNHROdX.m)RM#$_NLDOL	_F
+G;N3PRCCG0sDMNR
+4;N3PRHE#P84DR;P
+NR#3H_8PED;R4
+RNP3HFsolhNCXR"m").;P
+NR$3#M#_kCLsLR
+4;N3PR#_$MD_HLODCDR
+4;N#PR$LM_D	NO_GLFR
+4;
+@HR@.d:U:4c4.n:U:4c4qnRR
+q;N3HRs_0DFosHMCNlR""q;
+
+
+
+@HR@.d:U:464.n:U:464AnRR
+A;N3HRs_0DFosHMCNlR""A;
+
+
+
+@FR@.d:U:4n4.6:U:4n4Y6RR
+Y;N3HRs_0DFosHMCNlR""Y;H
+NR$3#MF_MNH##oCMlM40R;R
+b@:@j4::44R:.0CskRk0sCsR0k
+C;b@R@j::44::4.NRVDR#CV#NDCNRVD;#C
+@bR@.d:U:4c4.n:U:4c48nRORRYYy;
+---------------------------------@-
+ ftell;
+@E@MR@.d:.j:4::..4bcRs#FNHROdq.h7q$R#MD_LN_O	L;FG
+RNP30CGCNsMD;R4
+RNP3PH#ER8D4N;
+PHR3#E_P84DR;P
+NRs3FHNohl"CRq.h7q
+";N3PR#_$Mks#CL4LR;P
+NR$3#MH_DLC_OD4DR;P
+NRM#$_NLDOL	_F4GR;
+
+
+
+@HR@.d:cn:4::.c4qnRR
+q;N3HRs_0DFosHMCNlR""q;
+
+
+
+@HR@.d:6n:4::.64AnRR
+A;N3HRs_0DFosHMCNlR""A;
+
+
+
+@FR@.d:n6:4::.n4Y6RR
+Y;N3HRs_0DFosHMCNlR""Y;H
+NR$3#MF_MNH##oCMlM40R;R
+b@:@j4::44R:.0CskRk0sCsR0k
+C;b@R@j::44::4.NRVDR#CV#NDCNRVD;#C
+@bR@.d:cn:4::.c48nRORRYYy;
+---------------------------------@-
+ ftell;
+@E@MR@(4::((::R46I	FsR0OMjMc8C8MRCNV_s;OE
+RNP3PH#ER8D4N;
+PHR3#E_P84DR;P
+NR$3#Ml_VN"bRI	FsRB\":q\\OD0Cb\s[\Q7Qwj.6\l\#Nos0C\M\OjM0cC8MMO\\Mc0j8MMC38PE\""
+;
+
+
+
+@HR@U4:::4jUd:4R07NN:rdj79RNr0Nd9:j;H
+NR03sDs_FHNoMl"CR7NN0"
+;
+
+@HR@U4:::6jU6:6RN MLRDC LMND
+C;N3HRs_0DFosHMCNlRM" NCLD"
+;
+
+@HR@U4:::6UU.:nRF1DN18RD8FN;H
+NR03sDs_FHNoMl"CR1NDF8
+";
+@HR@g4::gU::R4.BODF	DRBF;O	
+RNH3Ds0_HFsolMNCBR"D	FO"
+;
+
+@FR@g4:::djgj:dRdTr:Rj9T__dM,C0T__.M,C0T__4M,C0T__jM;C0
+RNH3Ds0_HFsolMNCTR""
+;
+
+@FR@44:j4:4::4j4acRORM0a0OM;H
+NR03sDs_FHNoMl"CRa0OM"s;
+R4@@::nncn:n:bgRs#FNHROdhdm)RM#$_NLDOL	_FhGRm_)djq
+S=q MkSG
+A_=TjC_M0B
+S=4T__0MC
+=SYhdm)_Yj_;R
+s@:@4ncg:::ngUsRbFHN#OmdR)#dR$LM_D	NO_GLFRdm)_Sj
+q_=TjC_M0A
+S=4T__0MC
+=SBT__.M
+C0SmY=)jd__
+Y;s@R@4.:(:(c:.n:4RFbsNO#HdwR7h#4R$LM_D	NO_GLFRh7w4__T.M_H#S0
+7X=v.__4YB
+SpBi=D	FO
+=STT__.M;C0
+@sR@(4:c::c(Uc:RFbsNO#HdXRv.$R#MD_LN_O	LRFGv_X.jq
+S=l1k_Mc_CS0
+1D=1F
+N8S7A=Nr0NdS9
+YX=v.__jYs;
+R4@@::((c(:(:R4gbNsF#dHORmXh)#.R$LM_D	NO_GLFRmXh)1._k4l__#HM0q
+S=q MkSG
+A_=TjC_M0Y
+S=l1k_M4_C
+0;s@R@4g:(:(c:g.:4RFbsNO#HdhRQe$R#MD_LN_O	LRFGQ_he kMqGq
+S=N ML
+DCS Y=MGqk;R
+s@:@4Uc4:::U44b.Rs#FNHROdh.m)RM#$_NLDOL	_FhGRm_).a0OM
+=Sqm_)dj
+_YSTA=_Md_CS0
+YO=aM
+0;s@R@4d:U:Uc:dR:UbNsF#dHOR.vXRM#$_NLDOL	_FvGRXd._
+=Sq1_kl4C_M01
+S=F1DNS8
+AN=70jNr9Y
+S=.vX_Yd_;R
+s@:@4Ucn:::Un4bnRs#FNHROd74whRM#$_NLDOL	_F7GRw_h4T__jH0M#
+=S7v_X.d
+_YSiBp=FBDOS	
+T_=TjC_M0s;
+R4@@::UUcU:U:R4UbNsF#dHOR)Xm.$R#MD_LN_O	LRFGX.m)_l1k_H._M
+#0Shq=m_).j
+_YSTA=_M4_CS0
+Yk=1l__.M;C0
+@sR@g4:j::cg4j:UsRbFHN#OXdRmR).#_$MLODN	F_LGmRX)1._kdl__#HM0q
+S=)hmd__jYA
+S=.T__0MC
+=SY1_kldC_M0s;
+R4@@::g.c.:g:R4UbNsF#dHOR)Xm.$R#MD_LN_O	LRFGX.m)_l1k_Hc_M
+#0Sqq=hq7._Yj_
+=SAT__dM
+C0S1Y=kcl__0MC;R
+s@:@4gcc:::gc4bnRs#FNHROd74whRM#$_NLDOL	_F7GRw_h4T__dH0M#
+=S7v_X.j
+_YSiBp=FBDOS	
+T_=TdC_M0s;
+R4@@::gncn:g:R4jbNsF#dHOR7qh.#qR$LM_D	NO_GLFR7qh.jq_
+=SqT__.M
+C0ShA=m_)dj
+_YSqY=hq7._Yj_;R
+s@:@4gcU:::gUUsRbFHN#OvdRX#.R$LM_D	NO_GLFR.vX_S.
+qk=1l__.M
+C0S11=D8FN
+=SA7NN0r
+49SvY=X..__
+Y;s@R@4j:44::c4:j4UsRbFHN#OvdRX#.R$LM_D	NO_GLFR.vX_S4
+qk=1l__dM
+C0S11=D8FN
+=SA7NN0r
+.9SvY=X4.__
+Y;s@R@4j:4n::c4:jngsRbFHN#OhdRmR).#_$MLODN	F_LGmRh)j._
+=Sq kMqGA
+S=jT__0MC
+=SYh.m)_Yj_;R
+s@:@44:jUcj:4Un:4RFbsNO#HdwR7h#4R$LM_D	NO_GLFRh7w4__T4M_H#S0
+7X=v.__.YB
+SpBi=D	FO
+=STT__4M;C0
+@bR@4j::44::0.RsRkC0CskRk0sCb;
+Rj@@:44::.4:RDVN#VCRNCD#RDVN#
+C;C
+;
+

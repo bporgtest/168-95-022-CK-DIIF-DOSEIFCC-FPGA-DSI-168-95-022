@@ -1,0 +1,58 @@
+ ** Message System Log
+ ** Database: 
+ ** Date:   Wed Nov 28 15:12:59 2007
+
+
+****************
+Macro Parameters
+****************
+
+Name                            : cnt16dn
+Family                          : ProASIC3
+Output Format                   : VHDL
+Type                            : Linear
+Variation                       : Compact
+Async Clear                     : None
+Async Preset                    : None
+Sync Load                       : Active High
+Count Enable                    : Active High
+Clock                           : Rising
+Terminal Count                  : Active High
+Updown                          : None
+Width                           : 16
+Direction                       : Down
+
+*************
+Fanin Control
+*************
+
+Signal      Buffering   Max Load   Signal Width
+------      ---------   --------   ------------
+Sload         Auto         6
+Clock         None                      1
+
+**************
+Compile Report
+**************
+
+
+Netlist Resource Report
+=======================
+
+    CORE                     Used:     77  Total:   6144   (1.25%)
+    IO (W/ clocks)           Used:      0  Total:    151   (0.00%)
+    Differential IO          Used:      0  Total:     34   (0.00%)
+    GLOBAL (Chip+Quadrant)   Used:      0  Total:     18   (0.00%)
+    PLL                      Used:      0  Total:      1   (0.00%)
+    RAM/FIFO                 Used:      0  Total:      8   (0.00%)
+    Low Static ICC           Used:      0  Total:      1   (0.00%)
+    FlashROM                 Used:      0  Total:      1   (0.00%)
+    User JTAG                Used:      0  Total:      1   (0.00%)
+
+Written VHDL netlist to C:/Actelprj/DIIF250/smartgen\cnt16dn\cnt16dn.vhd.
+
+Wrote Behavioral VHDL model to
+C:/Actelprj/DIIF250/smartgen\cnt16dn\cnt16dn_behave.vhd.
+
+ ** Log Ended:   Wed Nov 28 15:13:00 2007
+

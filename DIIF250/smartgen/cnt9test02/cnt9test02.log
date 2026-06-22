@@ -1,0 +1,36 @@
+ ** Message System Log
+ ** Database: 
+ ** Date:   Mon May 15 14:55:22 2006
+
+
+****************
+Macro Parameters
+****************
+
+Name                            : cnt9test02
+Family                          : ProASIC3
+Output Format                   : VHDL
+Type                            : Linear
+Variation                       : Compact
+Async Clear                     : None
+Async Preset                    : None
+Sync Load                       : None
+Count Enable                    : None
+Clock                           : Rising
+Terminal Count                  : Active High
+Updown                          : None
+Width                           : 9
+Direction                       : Up
+
+*************
+Fanin Control
+*************
+
+Signal      Buffering   Max Load   Signal Width
+------      ---------   --------   ------------
+Clock         None                      1
+
+Written VHDL netlist to C:/Actelprj/test02/smartgen\cnt9test02\cnt9test02.vhd.
+
+ ** Log Ended:   Mon May 15 14:55:22 2006
+

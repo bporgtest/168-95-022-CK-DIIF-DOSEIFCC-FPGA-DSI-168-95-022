@@ -1,0 +1,190 @@
+| Wirelist created using version 5.2.
+V 5.2
+DESIGN_MAY_CONTAIN_RIPPERS__RECOMPILATION_AND_RELINKING_WITH_RIPPER_VERSION_OF_VIEWBASE_REQUIRED
+K No_License_Check test05
+DW test05
+SA @DATETIME=3-8-2012_12:53 
+AS actelcells:and3 LEVEL=HARD
+AS actelcells:and3 TF=AND3.TIM
+AS actelcells:and3 PINORDER=A B C Y
+AP actelcells:and3 1 PINTYPE=IN
+AP actelcells:and3 2 PINTYPE=IN
+AP actelcells:and3 3 PINTYPE=IN
+AP actelcells:and3 4 PINTYPE=OUT
+AS actelcells:inbuf IO=IN
+AS actelcells:inbuf LEVEL=HARD
+AS actelcells:inbuf TF=INBUF.TIM
+AS actelcells:inbuf PINORDER=PAD Y
+AP actelcells:inbuf 1 PINTYPE=IN
+AP actelcells:inbuf 2 PINTYPE=OUT
+AS actelcells:and2b LEVEL=HARD
+AS actelcells:and2b TF=AND2B.TIM
+AS actelcells:and2b PINORDER=A B Y
+AP actelcells:and2b 1 PINTYPE=IN
+AP actelcells:and2b 2 PINTYPE=IN
+AP actelcells:and2b 3 PINTYPE=OUT
+AS actelcells:and2 LEVEL=HARD
+AS actelcells:and2 TF=AND2.TIM
+AS actelcells:and2 PINORDER=A B Y
+AP actelcells:and2 1 PINTYPE=IN
+AP actelcells:and2 2 PINTYPE=IN
+AP actelcells:and2 3 PINTYPE=OUT
+AS actelcells:inv LEVEL=HARD
+AS actelcells:inv TF=INV.TIM
+AS actelcells:inv PINORDER=A Y
+AP actelcells:inv 1 PINTYPE=IN
+AP actelcells:inv 2 PINTYPE=OUT
+AS actelcells:and2a LEVEL=HARD
+AS actelcells:and2a TF=AND2A.TIM
+AS actelcells:and2a PINORDER=A B Y
+AP actelcells:and2a 1 PINTYPE=IN
+AP actelcells:and2a 2 PINTYPE=IN
+AP actelcells:and2a 3 PINTYPE=OUT
+AS actelcells:dfn1p1c1 LEVEL=HARD
+AS actelcells:dfn1p1c1 TF=DF1B.TIM
+AS actelcells:dfn1p1c1 PINORDER=CLK CLR D PRE Q
+AP actelcells:dfn1p1c1 1 PINTYPE=IN
+AP actelcells:dfn1p1c1 2 PINTYPE=IN
+AP actelcells:dfn1p1c1 3 PINTYPE=IN
+AP actelcells:dfn1p1c1 4 PINTYPE=IN
+AP actelcells:dfn1p1c1 5 PINTYPE=OUT
+AS sipo14en DEVICE=SIPO14EN
+AS sipo14en VHDLFILE=C:\Actelprj\test05\smartgen\sipo14en\sipo14en.vhd
+AS sipo14en VHDL=SIPO14EN
+AS sipo14en ACCEL=VANTAGE
+AS sipo14en VHDL_IMPORT_IEEE$STDLOGIC_ARITH=PACKGE
+AS sipo14en VHDL_IMPORT_IEEE$STDLOGIC_1164=PACKGE
+AS sipo14en VHDL_IMPORT_IEEE=LIBRARY
+AS sipo14en PINORDER=SHIFTEN SHIFTIN ACLR CLOCK Q[13:0]
+AP sipo14en 1 PINTYPE=IN
+AP sipo14en 1 VHDL_TYPE=STD_LOGIC
+AP sipo14en 2 PINTYPE=IN
+AP sipo14en 2 VHDL_TYPE=STD_LOGIC
+AP sipo14en 3 PINTYPE=IN
+AP sipo14en 3 VHDL_TYPE=STD_LOGIC
+AP sipo14en 4 PINTYPE=IN
+AP sipo14en 4 VHDL_TYPE=STD_LOGIC
+AP sipo14en 5 PINTYPE=OUT
+AP sipo14en 5 VHDL_TYPE=STD_LOGIC_VECTOR
+AS actelcells:or3 LEVEL=HARD
+AS actelcells:or3 TF=OR3.TIM
+AS actelcells:or3 PINORDER=A B C Y
+AP actelcells:or3 1 PINTYPE=IN
+AP actelcells:or3 2 PINTYPE=IN
+AP actelcells:or3 3 PINTYPE=IN
+AP actelcells:or3 4 PINTYPE=OUT
+AS cnt04dnen DEVICE=CNT04DNEN
+AS cnt04dnen VHDLFILE=C:\Actelprj\test05\smartgen\cnt04dnen\cnt04dnen.vhd
+AS cnt04dnen VHDL=CNT04DNEN
+AS cnt04dnen ACCEL=VANTAGE
+AS cnt04dnen VHDL_IMPORT_IEEE$STDLOGIC_ARITH=PACKGE
+AS cnt04dnen VHDL_IMPORT_IEEE$STDLOGIC_1164=PACKGE
+AS cnt04dnen VHDL_IMPORT_IEEE=LIBRARY
+AS cnt04dnen PINORDER=DATA[3:0] ENABLE SLOAD CLOCK Q[3:0] TCNT
+AP cnt04dnen 1 PINTYPE=IN
+AP cnt04dnen 1 VHDL_TYPE=STD_LOGIC_VECTOR
+AP cnt04dnen 2 PINTYPE=IN
+AP cnt04dnen 2 VHDL_TYPE=STD_LOGIC
+AP cnt04dnen 3 PINTYPE=IN
+AP cnt04dnen 3 VHDL_TYPE=STD_LOGIC
+AP cnt04dnen 4 PINTYPE=IN
+AP cnt04dnen 4 VHDL_TYPE=STD_LOGIC
+AP cnt04dnen 5 PINTYPE=OUT
+AP cnt04dnen 5 VHDL_TYPE=STD_LOGIC_VECTOR
+AP cnt04dnen 6 PINTYPE=OUT
+AP cnt04dnen 6 VHDL_TYPE=STD_LOGIC
+AS actelcells:nor2 LEVEL=HARD
+AS actelcells:nor2 TF=NOR2.TIM
+AS actelcells:nor2 PINORDER=A B Y
+AP actelcells:nor2 1 PINTYPE=IN
+AP actelcells:nor2 2 PINTYPE=IN
+AP actelcells:nor2 3 PINTYPE=OUT
+AS actelcells:outbuf IO=OUT
+AS actelcells:outbuf LEVEL=HARD
+AS actelcells:outbuf TF=OUTBUF.TIM
+AS actelcells:outbuf PINORDER=D PAD
+AP actelcells:outbuf 1 PINTYPE=IN
+AP actelcells:outbuf 2 PINTYPE=OUT
+AS actelcells:or2 LEVEL=HARD
+AS actelcells:or2 TF=OR2.TIM
+AS actelcells:or2 PINORDER=A B Y
+AP actelcells:or2 1 PINTYPE=IN
+AP actelcells:or2 2 PINTYPE=IN
+AP actelcells:or2 3 PINTYPE=OUT
+AN RST_FAST[13:0] VLBUSISONSHEET=12
+AN PRST[13:0] VLBUSISONSHEET=12
+AN I,I,I,I VLBUSISONSHEET=12
+G GND
+M actelcells:and3 $12I305
+I $12I305 actelcells:and3 $12N288 PWRST $12N173 INT_FLT 
+M actelcells:inbuf $12I277
+I $12I277 actelcells:inbuf FLTST2 RSTA2 
+M actelcells:inbuf $12I278
+I $12I278 actelcells:inbuf FLTST1 RSTA1 
+M actelcells:and2b $12I279
+I $12I279 actelcells:and2b RSTA2 RSTA1 RLY_FLT 
+M actelcells:and2 $12I280
+I $12I280 actelcells:and2 RSTA2 RSTA1 RLY_OK 
+M actelcells:inv $12I281
+I $12I281 actelcells:inv RLY_FLT RLY_FLT_N 
+M actelcells:and2a $12I257
+I $12I257 actelcells:and2a PRST11 PRST10 RST1011 
+M actelcells:and2a $12I237
+I $12I237 actelcells:and2a ION_FLT RST23 RST23OK 
+M actelcells:and2 $12I238
+I $12I238 actelcells:and2 RST23 ION_FLT RST23WAIT 
+M actelcells:and2a $12I228
+I $12I228 actelcells:and2a $12N227 RST12 RST12BAD 
+M actelcells:and2 $12I229
+I $12I229 actelcells:and2 RST12 $12N227 RST12OK 
+M actelcells:and2a $12I223
+I $12I223 actelcells:and2a RLY_FLT RST01 RST01BAD 
+M actelcells:and2a $12I192
+I $12I192 actelcells:and2a PRST0 I $12N187 
+M actelcells:dfn1p1c1 $12I152
+I $12I152 actelcells:dfn1p1c1 O RST1011 O RST_FIRST POR_ACT 
+M actelcells:and2a $12I157
+I $12I157 actelcells:and2a RST_FAST1 RST_FAST0 RST_FIRST 
+M actelcells:and2a $12I158
+I $12I158 actelcells:and2a PRST1 PRST0 RST01 
+M sipo14en $12I160
+I $12I160 sipo14en RST_SEQ_EN POR_ACT RST_FIRST G240SQ PRST[13:0] 
+M sipo14en $12I179
+I $12I179 sipo14en EN4K PWRST O CLK_FAST RST_FAST[13:0] 
+M actelcells:and2 $12I226
+I $12I226 actelcells:and2 RST01 RLY_FLT RST01OK 
+M actelcells:and2 $12I241
+I $12I241 actelcells:and2 RLY_FLT ION_FLT_FF $12N227 
+M actelcells:and2a $12I165
+I $12I165 actelcells:and2a PRST10 PRST3 RST34 
+M actelcells:or3 $12I193
+I $12I193 actelcells:or3 RST23OK RST34 RST1011 $12N188 
+M actelcells:or3 $12I194
+I $12I194 actelcells:or3 $12N187 RST01OK RST12OK $12N191 
+M actelcells:inbuf $12I168
+I $12I168 actelcells:inbuf FPGA_RST $12N173 
+M cnt04dnen $12I299
+I $12I299 cnt04dnen I,I,I,I I NO_REAL_FLT TIMEBASE4 ? TC_RLY 
+M actelcells:and3 $12I298
+I $12I298 actelcells:and3 TC_RLY TIMEBASE4 RLY_FLT_N $12N290 
+M actelcells:nor2 $12I335
+I $12I335 actelcells:nor2 PRST7 FLT_FAIL $12N288 
+M actelcells:outbuf $12I294
+I $12I294 actelcells:outbuf $12N288 RLY_FLT_LED 
+M actelcells:and2a $12I170
+I $12I170 actelcells:and2a PRST2 PRST1 RST12 
+M actelcells:and2a $12I166
+I $12I166 actelcells:and2a PRST3 PRST2 RST23 
+M actelcells:dfn1p1c1 $12I297
+I $12I297 actelcells:dfn1p1c1 GND RLY_FF_CLR GND $12N290 FLT_FAIL 
+M actelcells:inv $12I347
+I $12I347 actelcells:inv POR_IN PWRST 
+M actelcells:inbuf $12I346
+I $12I346 actelcells:inbuf POR POR_IN 
+M actelcells:or3 $12I190
+I $12I190 actelcells:or3 $12N191 $12N188 CLR_SW2 RST_SEQ_EN 
+M actelcells:or3 $12I350
+I $12I350 actelcells:or3 $12N351 RST_EXT RST1011 RLY_FF_CLR 
+M actelcells:or2 $12I302
+I $12I302 actelcells:or2 CLR_SW2 RST12 $12N351 
+EW

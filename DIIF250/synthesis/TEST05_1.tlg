@@ -1,0 +1,111 @@
+@N: CD630 :"C:\Actelprj\DIIF250\viewdraw\TEST05.vhd":8:7:8:12|Synthesizing work.test05.def_arch 
+@W: CD638 :"C:\Actelprj\DIIF250\viewdraw\TEST05.vhd":568:11:568:11|Signal o is undriven 
+@W: CD638 :"C:\Actelprj\DIIF250\viewdraw\TEST05.vhd":586:32:586:32|Signal i is undriven 
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":2722:10:2722:12|Synthesizing proasic3.vcc.syn_black_box 
+Post processing for proasic3.vcc.syn_black_box
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":1782:10:1782:12|Synthesizing proasic3.gnd.syn_black_box 
+Post processing for proasic3.gnd.syn_black_box
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":1929:10:1929:12|Synthesizing proasic3.inv.syn_black_box 
+Post processing for proasic3.inv.syn_black_box
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":2258:10:2258:15|Synthesizing proasic3.outbuf.syn_black_box 
+Post processing for proasic3.outbuf.syn_black_box
+@N: CD630 :"C:\Actelprj\DIIF250\smartgen\cnt14up\cnt14up.vhd":7:7:7:13|Synthesizing work.cnt14up.def_arch 
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":2852:10:2852:13|Synthesizing proasic3.buff.syn_black_box 
+Post processing for proasic3.buff.syn_black_box
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":1996:10:1996:12|Synthesizing proasic3.mx2.syn_black_box 
+Post processing for proasic3.mx2.syn_black_box
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":2817:10:2817:13|Synthesizing proasic3.xor2.syn_black_box 
+Post processing for proasic3.xor2.syn_black_box
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":1374:10:1374:13|Synthesizing proasic3.dfn1.syn_black_box 
+Post processing for proasic3.dfn1.syn_black_box
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":38:10:38:13|Synthesizing proasic3.and3.syn_black_box 
+Post processing for proasic3.and3.syn_black_box
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":14:10:14:13|Synthesizing proasic3.and2.syn_black_box 
+Post processing for proasic3.and2.syn_black_box
+Post processing for work.cnt14up.def_arch
+@W: CL168 :"C:\Actelprj\DIIF250\smartgen\cnt14up\cnt14up.vhd":208:4:208:17|Pruning instance INV_Sum_0_inst - not in use ... 
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":2222:10:2222:12|Synthesizing proasic3.or3.syn_black_box 
+Post processing for proasic3.or3.syn_black_box
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":2198:10:2198:12|Synthesizing proasic3.or2.syn_black_box 
+Post processing for proasic3.or2.syn_black_box
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":2101:10:2101:14|Synthesizing proasic3.nor2a.syn_black_box 
+Post processing for proasic3.nor2a.syn_black_box
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":22:10:22:14|Synthesizing proasic3.and2a.syn_black_box 
+Post processing for proasic3.and2a.syn_black_box
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":1531:10:1531:17|Synthesizing proasic3.dfn1p1c1.syn_black_box 
+Post processing for proasic3.dfn1p1c1.syn_black_box
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":1788:10:1788:14|Synthesizing proasic3.inbuf.syn_black_box 
+Post processing for proasic3.inbuf.syn_black_box
+@N: CD630 :"C:\Actelprj\DIIF250\smartgen\sipo14en\sipo14en.vhd":7:7:7:14|Synthesizing work.sipo14en.def_arch 
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":1393:10:1393:15|Synthesizing proasic3.dfn1c1.syn_black_box 
+Post processing for proasic3.dfn1c1.syn_black_box
+Post processing for work.sipo14en.def_arch
+@N: CD630 :"C:\Actelprj\DIIF250\smartgen\cnt16dn\cnt16dn.vhd":8:7:8:13|Synthesizing work.cnt16dn.def_arch 
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":2093:10:2093:13|Synthesizing proasic3.nor2.syn_black_box 
+Post processing for proasic3.nor2.syn_black_box
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":47:10:47:14|Synthesizing proasic3.and3a.syn_black_box 
+Post processing for proasic3.and3a.syn_black_box
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":1457:10:1457:15|Synthesizing proasic3.dfn1e1.syn_black_box 
+Post processing for proasic3.dfn1e1.syn_black_box
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":2782:10:2782:14|Synthesizing proasic3.xnor2.syn_black_box 
+Post processing for proasic3.xnor2.syn_black_box
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":2117:10:2117:13|Synthesizing proasic3.nor3.syn_black_box 
+Post processing for proasic3.nor3.syn_black_box
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":1403:10:1403:15|Synthesizing proasic3.dfn1e0.syn_black_box 
+Post processing for proasic3.dfn1e0.syn_black_box
+Post processing for work.cnt16dn.def_arch
+@W: CL168 :"C:\Actelprj\DIIF250\smartgen\cnt16dn\cnt16dn.vhd":316:4:316:13|Pruning instance U_NOR2_0_1 - not in use ... 
+@W: CL168 :"C:\Actelprj\DIIF250\smartgen\cnt16dn\cnt16dn.vhd":280:4:280:15|Pruning instance U_NOR2_15_16 - not in use ... 
+@N: CD630 :"C:\Actelprj\DIIF250\smartgen\mux05x08\mux05x08.vhd":7:7:7:14|Synthesizing work.mux05x08.def_arch 
+Post processing for work.mux05x08.def_arch
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":1383:10:1383:15|Synthesizing proasic3.dfn1c0.syn_black_box 
+Post processing for proasic3.dfn1c0.syn_black_box
+@N: CD630 :"C:\Actelprj\DIIF250\smartgen\reg4pre\reg4pre.vhd":7:7:7:13|Synthesizing work.reg4pre.def_arch 
+Post processing for work.reg4pre.def_arch
+@N: CD630 :"C:\Actelprj\DIIF250\smartgen\div100\div100.vhd":7:7:7:12|Synthesizing work.div100.def_arch 
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":56:10:56:14|Synthesizing proasic3.and3b.syn_black_box 
+Post processing for proasic3.and3b.syn_black_box
+Post processing for work.div100.def_arch
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":30:10:30:14|Synthesizing proasic3.and2b.syn_black_box 
+Post processing for proasic3.and2b.syn_black_box
+@N: CD630 :"C:\Actelprj\DIIF250\smartgen\lat14\lat14.vhd":7:7:7:11|Synthesizing work.lat14.def_arch 
+Post processing for work.lat14.def_arch
+@N: CD630 :"C:\Actelprj\DIIF250\smartgen\sipo20en\sipo20en.vhd":7:7:7:14|Synthesizing work.sipo20en.def_arch 
+Post processing for work.sipo20en.def_arch
+@N: CD630 :"C:\Actelprj\DIIF250\smartgen\cnt04dnen\cnt04dnen.vhd":7:7:7:15|Synthesizing work.cnt04dnen.def_arch 
+Post processing for work.cnt04dnen.def_arch
+@W: CL168 :"C:\Actelprj\DIIF250\smartgen\cnt04dnen\cnt04dnen.vhd":104:4:104:17|Pruning instance INV_Sum_0_inst - not in use ... 
+@N: CD630 :"C:\Actelprj\DIIF250\smartgen\cnt08upen\cnt08upen.vhd":7:7:7:15|Synthesizing work.cnt08upen.def_arch 
+Post processing for work.cnt08upen.def_arch
+@W: CL168 :"C:\Actelprj\DIIF250\smartgen\cnt08upen\cnt08upen.vhd":128:4:128:17|Pruning instance INV_Sum_0_inst - not in use ... 
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":2214:10:2214:13|Synthesizing proasic3.or2b.syn_black_box 
+Post processing for proasic3.or2b.syn_black_box
+@N: CD630 :"C:\Actelprj\DIIF250\smartgen\mux04x10\mux04x10.vhd":7:7:7:14|Synthesizing work.mux04x10.def_arch 
+Post processing for work.mux04x10.def_arch
+@N: CD630 :"C:\Actelprj\DIIF250\smartgen\cnt08updn\cnt08updn.vhd":7:7:7:15|Synthesizing work.cnt08updn.def_arch 
+Post processing for work.cnt08updn.def_arch
+@W: CL168 :"C:\Actelprj\DIIF250\smartgen\cnt08updn\cnt08updn.vhd":204:4:204:17|Pruning instance INV_Sum_0_inst - not in use ... 
+@N: CD630 :"C:\Actelprj\DIIF250\smartgen\lat14en\lat14en.vhd":7:7:7:13|Synthesizing work.lat14en.def_arch 
+Post processing for work.lat14en.def_arch
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":1038:10:1038:13|Synthesizing proasic3.dfi1.syn_black_box 
+Post processing for proasic3.dfi1.syn_black_box
+@N: CD630 :"C:\Actelprj\DIIF250\smartgen\piso18en\piso18en.vhd":7:7:7:14|Synthesizing work.piso18en.def_arch 
+Post processing for work.piso18en.def_arch
+@N: CD630 :"C:\Actelprj\DIIF250\smartgen\mux10x04\mux10x04.vhd":7:7:7:14|Synthesizing work.mux10x04.def_arch 
+Post processing for work.mux10x04.def_arch
+@N: CD630 :"C:\Actelprj\DIIF250\smartgen\div4phase\div4phase.vhd":7:7:7:15|Synthesizing work.div4phase.def_arch 
+Post processing for work.div4phase.def_arch
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":2032:10:2032:14|Synthesizing proasic3.nand2.syn_black_box 
+Post processing for proasic3.nand2.syn_black_box
+@N: CD630 :"C:\Actelprj\DIIF250\smartgen\cnt05dnen\cnt05dnen.vhd":7:7:7:15|Synthesizing work.cnt05dnen.def_arch 
+Post processing for work.cnt05dnen.def_arch
+@W: CL168 :"C:\Actelprj\DIIF250\smartgen\cnt05dnen\cnt05dnen.vhd":121:4:121:17|Pruning instance INV_Sum_0_inst - not in use ... 
+@N: CD630 :"C:\Actel\Libero_v9.1\Synopsys\synplify_E201009A-1\lib\proasic\proasic3.vhd":2858:10:2858:15|Synthesizing proasic3.clkint.syn_black_box 
+Post processing for proasic3.clkint.syn_black_box
+@N: CD630 :"C:\Actelprj\DIIF250\smartgen\sipo08en\sipo08en.vhd":7:7:7:14|Synthesizing work.sipo08en.def_arch 
+Post processing for work.sipo08en.def_arch
+Post processing for work.test05.def_arch
+@W: CL168 :"C:\Actelprj\DIIF250\viewdraw\TEST05.vhd":2679:4:2679:11|Pruning instance 	$7I266 - not in use ... 
+@W: CL168 :"C:\Actelprj\DIIF250\viewdraw\TEST05.vhd":2149:4:2149:12|Pruning instance 	$12I238 - not in use ... 
+@W: CL168 :"C:\Actelprj\DIIF250\viewdraw\TEST05.vhd":1374:4:1374:12|Pruning instance 	$12I223 - not in use ... 
+@W: CL168 :"C:\Actelprj\DIIF250\viewdraw\TEST05.vhd":1142:4:1142:12|Pruning instance 	$12I228 - not in use ... 

@@ -1,0 +1,36 @@
+ ** Message System Log
+ ** Database: 
+ ** Date:   Sun Jun 11 18:48:41 2006
+
+
+****************
+Macro Parameters
+****************
+
+Name                            : reg4pre
+Family                          : ProASIC3
+Output Format                   : VHDL
+Type                            : Storage Register
+Variation                       : Parallel-In/Parallel-Out
+Load Enable                     : None
+Async Clear                     : Active High
+Async Set                       : Active High
+Test Enable                     : None
+Clock                           : Rising
+Width                           : 4
+Output                          : Active High
+
+*************
+Fanin Control
+*************
+
+Signal      Buffering   Max Load   Signal Width
+------      ---------   --------   ------------
+Aclr          Auto         8
+Aset          Auto         8
+Clock         None                      1
+
+Written VHDL netlist to C:/Actelprj/test02/smartgen\reg4pre\reg4pre.vhd.
+
+ ** Log Ended:   Sun Jun 11 18:48:41 2006
+

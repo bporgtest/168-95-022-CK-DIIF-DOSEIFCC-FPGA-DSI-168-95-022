@@ -1,0 +1,36 @@
+ ** Message System Log
+ ** Database: 
+ ** Date:   Sun Jun 11 17:21:45 2006
+
+
+****************
+Macro Parameters
+****************
+
+Name                            : lat14en
+Family                          : ProASIC3
+Output Format                   : VHDL
+Type                            : Storage Register
+Variation                       : Parallel-In/Parallel-Out
+Load Enable                     : Active High
+Async Clear                     : Active High
+Async Set                       : None
+Test Enable                     : None
+Clock                           : Rising
+Width                           : 4
+Output                          : Active High
+
+*************
+Fanin Control
+*************
+
+Signal      Buffering   Max Load   Signal Width
+------      ---------   --------   ------------
+Enable        Auto         6
+Aclr          Auto         8
+Clock         None                      1
+
+Written VHDL netlist to C:/Actelprj/test02/smartgen\lat14en\lat14en.vhd.
+
+ ** Log Ended:   Sun Jun 11 17:21:46 2006
+

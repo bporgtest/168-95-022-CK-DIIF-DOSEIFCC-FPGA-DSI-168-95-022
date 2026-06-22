@@ -1,0 +1,37 @@
+ ** Message System Log
+ ** Database: 
+ ** Date:   Fri Jun 02 17:12:14 2006
+
+
+****************
+Macro Parameters
+****************
+
+Name                            : div100
+Family                          : ProASIC3
+Output Format                   : VHDL
+Type                            : Linear
+Variation                       : Compact
+Async Clear                     : None
+Async Preset                    : None
+Sync Load                       : Active High
+Count Enable                    : None
+Clock                           : Rising
+Terminal Count                  : Active High
+Updown                          : None
+Width                           : 8
+Direction                       : Down
+
+*************
+Fanin Control
+*************
+
+Signal      Buffering   Max Load   Signal Width
+------      ---------   --------   ------------
+Sload         Auto         6
+Clock         None                      1
+
+Written VHDL netlist to C:/Actelprj/test02/smartgen\div100\div100.vhd.
+
+ ** Log Ended:   Fri Jun 02 17:12:14 2006
+

@@ -1,0 +1,178 @@
+| Wirelist created using version 5.2.
+V 5.2
+DESIGN_MAY_CONTAIN_RIPPERS__RECOMPILATION_AND_RELINKING_WITH_RIPPER_VERSION_OF_VIEWBASE_REQUIRED
+K No_License_Check test05
+DW test05
+SA @DATETIME=3-8-2012_12:53 
+AS actelcells:inbuf IO=IN
+AS actelcells:inbuf LEVEL=HARD
+AS actelcells:inbuf TF=INBUF.TIM
+AS actelcells:inbuf PINORDER=PAD Y
+AP actelcells:inbuf 1 PINTYPE=IN
+AP actelcells:inbuf 2 PINTYPE=OUT
+AS actelcells:inv LEVEL=HARD
+AS actelcells:inv TF=INV.TIM
+AS actelcells:inv PINORDER=A Y
+AP actelcells:inv 1 PINTYPE=IN
+AP actelcells:inv 2 PINTYPE=OUT
+AS actelcells:outbuf IO=OUT
+AS actelcells:outbuf LEVEL=HARD
+AS actelcells:outbuf TF=OUTBUF.TIM
+AS actelcells:outbuf PINORDER=D PAD
+AP actelcells:outbuf 1 PINTYPE=IN
+AP actelcells:outbuf 2 PINTYPE=OUT
+AS mux04x10 DEVICE=MUX04X10
+AS mux04x10 VHDLFILE=C:\Actelprj\test05\smartgen\mux04x10\mux04x10.vhd
+AS mux04x10 VHDL=MUX04X10
+AS mux04x10 ACCEL=VANTAGE
+AS mux04x10 VHDL_IMPORT_IEEE$STDLOGIC_ARITH=PACKGE
+AS mux04x10 VHDL_IMPORT_IEEE$STDLOGIC_1164=PACKGE
+AS mux04x10 VHDL_IMPORT_IEEE=LIBRARY
+AS mux04x10 PINORDER=DATA0_PORT[3:0] DATA1_PORT[3:0] DATA2_PORT[3:0] DATA3_PORT[3:0] DATA4_PORT[3:0] DATA5_PORT[3:0] DATA6_PORT[3:0] DATA7_PORT[3:0] DATA8_PORT[3:0] DATA9_PORT[3:0] SEL0 SEL1 SEL2 SEL3 RESULT[3:0]
+AP mux04x10 1 PINTYPE=IN
+AP mux04x10 1 VHDL_TYPE=STD_LOGIC_VECTOR
+AP mux04x10 2 PINTYPE=IN
+AP mux04x10 2 VHDL_TYPE=STD_LOGIC_VECTOR
+AP mux04x10 3 PINTYPE=IN
+AP mux04x10 3 VHDL_TYPE=STD_LOGIC_VECTOR
+AP mux04x10 4 PINTYPE=IN
+AP mux04x10 4 VHDL_TYPE=STD_LOGIC_VECTOR
+AP mux04x10 5 PINTYPE=IN
+AP mux04x10 5 VHDL_TYPE=STD_LOGIC_VECTOR
+AP mux04x10 6 PINTYPE=IN
+AP mux04x10 6 VHDL_TYPE=STD_LOGIC_VECTOR
+AP mux04x10 7 PINTYPE=IN
+AP mux04x10 7 VHDL_TYPE=STD_LOGIC_VECTOR
+AP mux04x10 8 PINTYPE=IN
+AP mux04x10 8 VHDL_TYPE=STD_LOGIC_VECTOR
+AP mux04x10 9 PINTYPE=IN
+AP mux04x10 9 VHDL_TYPE=STD_LOGIC_VECTOR
+AP mux04x10 10 PINTYPE=IN
+AP mux04x10 10 VHDL_TYPE=STD_LOGIC_VECTOR
+AP mux04x10 11 PINTYPE=IN
+AP mux04x10 11 VHDL_TYPE=STD_LOGIC
+AP mux04x10 12 PINTYPE=IN
+AP mux04x10 12 VHDL_TYPE=STD_LOGIC
+AP mux04x10 13 PINTYPE=IN
+AP mux04x10 13 VHDL_TYPE=STD_LOGIC
+AP mux04x10 14 PINTYPE=IN
+AP mux04x10 14 VHDL_TYPE=STD_LOGIC
+AP mux04x10 15 PINTYPE=OUT
+AP mux04x10 15 VHDL_TYPE=STD_LOGIC_VECTOR
+AS actelcells:and3 LEVEL=HARD
+AS actelcells:and3 TF=AND3.TIM
+AS actelcells:and3 PINORDER=A B C Y
+AP actelcells:and3 1 PINTYPE=IN
+AP actelcells:and3 2 PINTYPE=IN
+AP actelcells:and3 3 PINTYPE=IN
+AP actelcells:and3 4 PINTYPE=OUT
+AN TP[3:0] VLBUSISONSHEET=10
+AN ASYM_GATE,FIRST_CNT,ASYM_CNT,ASY_LAT VLBUSISONSHEET=10
+AN RST_FIRST,RST_SEQ_EN,RST01,RST1011 VLBUSISONSHEET=10
+AN CHIN3,B3STA,B3STB,BSTR3 VLBUSISONSHEET=10
+AN NO_REAL_FLT,TC_RLY,RLY_FF_CLR,FLT_FAIL VLBUSISONSHEET=10
+AN ASYM_TC,SET_ASY_FLT,ASYM_TST,ASYM_FLT_FF VLBUSISONSHEET=10
+AN FLA[1:4] VLBUSISONSHEET=10
+AN CH[1:4] VLBUSISONSHEET=10
+AN G480EN,CNT_BEN1,BTC1,FLA1 VLBUSISONSHEET=10
+AN SET_ASY_FLT,ASY_CLR,TCNUL,XL_BYP1 VLBUSISONSHEET=10
+AN TSONE,P25MS,WAIT2CYC,DBCLK0 VLBUSISONSHEET=10
+M actelcells:inbuf $10I391
+I $10I391 actelcells:inbuf CAL CAL_SW 
+M actelcells:inv $10I372
+I $10I372 actelcells:inv $10N376 $10N374 
+M actelcells:inbuf $10I373
+I $10I373 actelcells:inbuf SPARE1_SW $10N376 
+M actelcells:outbuf $10I359
+I $10I359 actelcells:outbuf FRSYNC TP9 
+M actelcells:outbuf $10I361
+I $10I361 actelcells:outbuf POR_ACT TP8 
+M actelcells:outbuf $10I353
+I $10I353 actelcells:outbuf FRD TP12 
+M actelcells:outbuf $10I349
+I $10I349 actelcells:outbuf INT_FLT_CLR TP17 
+M actelcells:outbuf $10I346
+I $10I346 actelcells:outbuf INT_FLT TP14 
+M actelcells:outbuf $10I342
+I $10I342 actelcells:outbuf G240SQ TP20 
+M actelcells:outbuf $10I332
+I $10I332 actelcells:outbuf FREQ_BAD TP15 
+M actelcells:inbuf $10I325
+I $10I325 actelcells:inbuf SPARE2_SW $10N324 
+M actelcells:inv $10I329
+I $10I329 actelcells:inv $10N324 XL_BYP 
+M actelcells:inbuf $10I309
+I $10I309 actelcells:inbuf BA3 $10N308 
+M actelcells:inbuf $10I310
+I $10I310 actelcells:inbuf BA1 $10N306 
+M actelcells:inbuf $10I311
+I $10I311 actelcells:inbuf BA2 $10N307 
+M actelcells:inbuf $10I312
+I $10I312 actelcells:inbuf BA0 $10N305 
+M actelcells:inv $10I318
+I $10I318 actelcells:inv $10N306 XL_BYP1 
+M actelcells:inv $10I319
+I $10I319 actelcells:inv $10N305 XL_BYP0 
+M actelcells:inv $10I320
+I $10I320 actelcells:inv $10N307 $10N395 
+M actelcells:inv $10I321
+I $10I321 actelcells:inv $10N308 $10N304 
+M actelcells:inbuf $10I289
+I $10I289 actelcells:inbuf DA3 $10N288 
+M actelcells:inbuf $10I290
+I $10I290 actelcells:inbuf DA1 $10N286 
+M actelcells:inbuf $10I291
+I $10I291 actelcells:inbuf DA2 $10N287 
+M actelcells:inbuf $10I292
+I $10I292 actelcells:inbuf DA0 $10N285 
+M actelcells:inv $10I298
+I $10I298 actelcells:inv $10N286 SVC_BLNB 
+M actelcells:inv $10I300
+I $10I300 actelcells:inv $10N287 B_SYNC_EN 
+M actelcells:inv $10I301
+I $10I301 actelcells:inv $10N288 $10N284 
+M actelcells:outbuf $10I248
+I $10I248 actelcells:outbuf TP0 TEST4 
+M actelcells:outbuf $10I249
+I $10I249 actelcells:outbuf TP1 TEST3 
+M actelcells:outbuf $10I250
+I $10I250 actelcells:outbuf TP2 TEST2 
+M actelcells:outbuf $10I251
+I $10I251 actelcells:outbuf TP3 TEST1 
+M actelcells:inbuf $10I252
+I $10I252 actelcells:inbuf TA3 $10N244 
+M actelcells:inbuf $10I253
+I $10I253 actelcells:inbuf TA2 $10N245 
+M actelcells:inbuf $10I254
+I $10I254 actelcells:inbuf TA1 $10N246 
+M actelcells:inbuf $10I255
+I $10I255 actelcells:inbuf TA0 $10N247 
+M actelcells:inv $10I257
+I $10I257 actelcells:inv $10N246 $10N260 
+M actelcells:inv $10I258
+I $10I258 actelcells:inv $10N245 $10N261 
+M actelcells:inv $10I259
+I $10I259 actelcells:inv $10N244 $10N272 
+M actelcells:inv $10I267
+I $10I267 actelcells:inv $10N247 $10N256 
+M mux04x10 $10I279
+I $10I279 mux04x10 CH[1:4] FLA[1:4] ASYM_GATE,FIRST_CNT,ASYM_CNT,ASY_LAT RST_FIRST,RST_SEQ_EN,RST01,RST1011 CHIN3,B3STA,B3STB,BSTR3 NO_REAL_FLT,TC_RLY,RLY_FF_CLR,FLT_FAIL ASYM_TC,SET_ASY_FLT,ASYM_TST,ASYM_FLT_FF G480EN,CNT_BEN1,BTC1,FLA1 SET_ASY_FLT,ASY_CLR,TCNUL,XL_BYP1 TSONE,P25MS,WAIT2CYC,DBCLK0 $10N256 $10N260 $10N261 $10N272 TP[3:0] 
+M actelcells:outbuf $10I339
+I $10I339 actelcells:outbuf CLK2K TP19 
+M actelcells:outbuf $10I357
+I $10I357 actelcells:outbuf PHA TP7 
+M actelcells:outbuf $10I336
+I $10I336 actelcells:outbuf $10N335 TP11 
+M actelcells:outbuf $10I351
+I $10I351 actelcells:outbuf TCINT TP10 
+M actelcells:and3 $10I380
+I $10I380 actelcells:and3 $10N386 $10N304 $10N395 $10N381 
+M actelcells:and3 $10I385
+I $10I385 actelcells:and3 $10N284 $10N284 CAL_SW $10N386 
+M actelcells:inv $10I299
+I $10I299 actelcells:inv $10N285 SVC_BLNA 
+M actelcells:and3 $10I377
+I $10I377 actelcells:and3 $10N381 $10N374 XL_BYP $10N335 
+M actelcells:inbuf $10I326
+I $10I326 actelcells:inbuf SVC SVC_SW 
+EW

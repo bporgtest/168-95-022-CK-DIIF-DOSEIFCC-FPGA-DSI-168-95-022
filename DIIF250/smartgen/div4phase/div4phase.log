@@ -1,0 +1,37 @@
+ ** Message System Log
+ ** Database: 
+ ** Date:   Fri Jun 02 17:13:33 2006
+
+
+****************
+Macro Parameters
+****************
+
+Name                            : div4phase
+Family                          : ProASIC3
+Output Format                   : VHDL
+Type                            : Linear
+Variation                       : Compact
+Async Clear                     : None
+Async Preset                    : None
+Sync Load                       : Active High
+Count Enable                    : None
+Clock                           : Rising
+Terminal Count                  : Active High
+Updown                          : None
+Width                           : 4
+Direction                       : Down
+
+*************
+Fanin Control
+*************
+
+Signal      Buffering   Max Load   Signal Width
+------      ---------   --------   ------------
+Sload         Auto         6
+Clock         None                      1
+
+Written VHDL netlist to C:/Actelprj/test02/smartgen\div4phase\div4phase.vhd.
+
+ ** Log Ended:   Fri Jun 02 17:13:33 2006
+

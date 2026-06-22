@@ -1,0 +1,184 @@
+=====================================================================
+Parameters used to run compile:
+===============================
+
+Family      : ProASIC3
+Device      : A3P250
+Package     : 208 PQFP
+Source      : C:\Actelprj\DIIF250\synthesis\TEST05.edn
+              C:\Actelprj\DIIF250\synthesis\TEST05_sdc.sdc
+Format      : EDIF
+Topcell     : TEST05
+Speed grade : -2
+Temp        : 0:25:70
+Voltage     : 1.58:1.50:1.42
+
+Keep Existing Physical Constraints : No
+Keep Existing Timing Constraints   : Yes
+
+pdc_abort_on_error                 : Yes
+pdc_eco_display_unmatched_objects  : No
+pdc_eco_max_warnings               : 10000
+
+demote_globals                     : No
+promote_globals                    : No
+localclock_max_shared_instances    : 12
+localclock_buffer_tree_max_fanout  : 12
+
+combine_register                   : No
+delete_buffer_tree                 : No
+
+report_high_fanout_nets_limit      : 10
+
+=====================================================================
+Compile starts ...
+
+
+Netlist Optimization Report
+===========================
+
+Optimized macros:
+  - Dangling net drivers:   0
+  - Buffers:                2
+  - Inverters:              0
+  - Tieoff:                 31
+  - Logic combining:        364
+
+    Total macros optimized  397
+
+There were 0 error(s) and 0 warning(s) in this design.
+=====================================================================
+
+Reading previous post-compile physical placement constraints.
+
+
+There were 0 error(s) and 0 warning(s).
+
+=====================================================================
+Compile report:
+===============
+
+    CORE                       Used:   2037  Total:   6144   (33.15%)
+    IO (W/ clocks)             Used:    114  Total:    151   (75.50%)
+    Differential IO            Used:      0  Total:     34   (0.00%)
+    GLOBAL (Chip+Quadrant)     Used:      6  Total:     18   (33.33%)
+    PLL                        Used:      0  Total:      1   (0.00%)
+    RAM/FIFO                   Used:      0  Total:      8   (0.00%)
+    Low Static ICC             Used:      0  Total:      1   (0.00%)
+    FlashROM                   Used:      0  Total:      1   (0.00%)
+    User JTAG                  Used:      0  Total:      1   (0.00%)
+
+Global Information:
+
+    Type            | Used   | Total
+    ----------------|--------|--------------
+    Chip global     | 6      | 6  (100.00%)*
+    Quadrant global | 0      | 12 (0.00%)
+
+    (*) Chip globals may be assigned to Quadrant globals using the Multi-View Navigator (MVN)
+        or Physical Design Constraints (PDC).
+        They may also be assigned to Quadrant globals automatically during Layout.
+
+Core Information:
+
+    Type    | Instances    | Core tiles
+    --------|--------------|-----------
+    COMB    | 1478         | 1478
+    SEQ     | 508          | 559
+
+I/O Function:
+
+    Type                          | w/o register  | w/ register  | w/ DDR register
+    ------------------------------|---------------|--------------|----------------
+    Input I/O                     | 43            | 0            | 0
+    Output I/O                    | 71            | 0            | 0
+    Bidirectional I/O             | 0             | 0            | 0
+    Differential Input I/O Pairs  | 0             | 0            | 0
+    Differential Output I/O Pairs | 0             | 0            | 0
+
+I/O Technology:
+
+                                    |   Voltages    |             I/Os
+    --------------------------------|-------|-------|-------|--------|--------------
+    I/O Standard(s)                 | Vcci  | Vref  | Input | Output | Bidirectional
+    --------------------------------|-------|-------|-------|--------|--------------
+    LVTTL                           | 3.30v | N/A   | 43    | 71     | 0
+
+I/O Placement:
+
+    Locked  :   0
+    Placed  : 114 ( 100.00% )
+    UnPlaced:   0
+
+Net information report:
+=======================
+
+The following nets have been assigned to a chip global resource:
+    Fanout  Type          Name
+    --------------------------
+    257     CLK_NET       Net   : CLK_FAST
+                          Driver: \\$1I322\\
+                          Source: NETLIST
+    51      CLK_NET       Net   : BCLK
+                          Driver: \\$7I40\\_RNIO577
+                          Source: NETLIST
+    37      INT_NET       Net   : G240ENR
+                          Driver: \\$2I122\\_RNIMLR5
+                          Source: NETLIST
+    35      CLK_NET       Net   : DBCLK[0]
+                          Driver: \\$5I117\\/DFN1C1_Q_0_inst_RNI6ML
+                          Source: NETLIST
+    26      CLK_NET       Net   : ASY_LAT
+                          Driver: \\$3I352\\_RNI8AU5
+                          Source: NETLIST
+    18      INT_NET       Net   : G240SQ
+                          Driver: \\$2I160\\_RNIODR5
+                          Source: NETLIST
+
+High fanout nets in the post compile netlist:
+    Fanout  Type          Name
+    --------------------------
+    15      INT_NET       Net   : RST23
+                          Driver: \\$12I160\\/DFN1C1_Q_2_inst_RNIT42F
+    14      INT_NET       Net   : G480EN
+                          Driver: \\$2I497\\
+    14      INT_NET       Net   : RST_SEQ_EN
+                          Driver: \\$12I165\\_RNIOOHO2
+    14      INT_NET       Net   : \\$9I352\\.BUFF_3_Y
+                          Driver: \\$9I360\\_RNI2GPI
+    12      INT_NET       Net   : \\$13N14\\_0
+                          Driver: \\$13I41\\_RNI0V56_0
+    12      INT_NET       Net   : \\$13N14\\_1
+                          Driver: \\$13I41\\_RNI0V56_1
+    12      INT_NET       Net   : \\$13N14\\_2
+                          Driver: \\$13I41\\_RNI0V56
+    12      INT_NET       Net   : \\$5I132\\/N_Sload_1
+                          Driver: \\$5I132\\/U_BUFF_ld_1
+    12      INT_NET       Net   : \\$2I113\\/N_Sload_1
+                          Driver: \\$2I113\\/U_BUFF_ld_1
+    12      INT_NET       Net   : \\$5I156\\/BUFF_1_Y
+                          Driver: \\$5I156\\/BUFF_1
+
+Nets that are candidates for clock assignment and the resulting fanout:
+    Fanout  Type          Name
+    --------------------------
+    66      INT_NET       Net   : G480EN
+                          Driver: \\$2I497\\
+    58      INT_NET       Net   : BCLK2
+                          Driver: \\$7I30\\
+    49      INT_NET       Net   : EN4K
+                          Driver: \\$1I289\\/NOR3_Tcnt
+    36      INT_NET       Net   : ASY_CLR
+                          Driver: \\$3I259\\
+    30      INT_NET       Net   : \\$5N150\\
+                          Driver: \\$5I163\\
+    29      INT_NET       Net   : \\$2N125\\
+                          Driver: \\$2I467\\
+    27      INT_NET       Net   : DACTCQ
+                          Driver: \\$5I140\\
+    23      INT_NET       Net   : RST23
+                          Driver: \\$12I160\\/DFN1C1_Q_2_inst_RNIT42F
+    20      INT_NET       Net   : \\$10N247\\
+                          Driver: \\$10I255\\
+    20      INT_NET       Net   : PBQ[0]
+                          Driver: \\$9I352\\/DFN1C1_Q_0_inst

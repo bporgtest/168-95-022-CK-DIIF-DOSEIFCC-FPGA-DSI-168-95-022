@@ -1,0 +1,262 @@
+#Build: Synplify 9.0A1, Build 003R, Sep 12 2007
+#install: C:\Libero81\Synplify\Synplify_90A1
+#OS: Windows XP 5.1
+#Hostname: WDS-M70
+
+#Implementation: synthesis
+
+#Thu Jan 17 09:09:33 2008
+
+$ Start of Compile
+#Thu Jan 17 09:09:33 2008
+
+Synplicity VHDL Compiler, version 1.0, Build 094R, built Sep 13 2007
+Copyright (C) 1994-2007, Synplicity Inc.  All Rights Reserved
+
+@N: CD720 :"C:\Libero81\Synplify\Synplify_90A1\lib\vhd\std.vhd":123:18:123:21|Setting time resolution to ns
+Top entity isn't set yet!
+VHDL syntax check successful!
+
+Compiler output is up to date.  No re-compile necessary
+
+@N: CD630 :"C:\Actelprj\DIIF250\smartgen\cnt04dnen\cnt04dnen.vhd":7:7:7:15|Synthesizing work.cnt04dnen.def_arch 
+@N: CD630 :"C:\Libero81\Synplify\Synplify_90A1\lib\proasic\proasic3.vhd":1374:10:1374:13|Synthesizing proasic3.dfn1.syn_black_box 
+Post processing for proasic3.dfn1.syn_black_box
+@N: CD630 :"C:\Libero81\Synplify\Synplify_90A1\lib\proasic\proasic3.vhd":2088:10:2088:13|Synthesizing proasic3.nor2.syn_black_box 
+Post processing for proasic3.nor2.syn_black_box
+@N: CD630 :"C:\Libero81\Synplify\Synplify_90A1\lib\proasic\proasic3.vhd":1929:10:1929:12|Synthesizing proasic3.inv.syn_black_box 
+Post processing for proasic3.inv.syn_black_box
+@N: CD630 :"C:\Libero81\Synplify\Synplify_90A1\lib\proasic\proasic3.vhd":1991:10:1991:12|Synthesizing proasic3.mx2.syn_black_box 
+Post processing for proasic3.mx2.syn_black_box
+@N: CD630 :"C:\Libero81\Synplify\Synplify_90A1\lib\proasic\proasic3.vhd":22:10:22:14|Synthesizing proasic3.and2a.syn_black_box 
+Post processing for proasic3.and2a.syn_black_box
+@N: CD630 :"C:\Libero81\Synplify\Synplify_90A1\lib\proasic\proasic3.vhd":2812:10:2812:13|Synthesizing proasic3.xor2.syn_black_box 
+Post processing for proasic3.xor2.syn_black_box
+@N: CD630 :"C:\Libero81\Synplify\Synplify_90A1\lib\proasic\proasic3.vhd":2777:10:2777:14|Synthesizing proasic3.xnor2.syn_black_box 
+Post processing for proasic3.xnor2.syn_black_box
+@N: CD630 :"C:\Libero81\Synplify\Synplify_90A1\lib\proasic\proasic3.vhd":2217:10:2217:12|Synthesizing proasic3.or3.syn_black_box 
+Post processing for proasic3.or3.syn_black_box
+@N: CD630 :"C:\Libero81\Synplify\Synplify_90A1\lib\proasic\proasic3.vhd":2112:10:2112:13|Synthesizing proasic3.nor3.syn_black_box 
+Post processing for proasic3.nor3.syn_black_box
+Post processing for work.cnt04dnen.def_arch
+@W: CL168 :"C:\Actelprj\DIIF250\smartgen\cnt04dnen\cnt04dnen.vhd":104:4:104:17|Pruning instance INV_Sum_0_inst - not in use ... 
+@END
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+# Thu Jan 17 09:09:34 2008
+
+###########################################################]
+Synplicity Proasic Technology Mapper, Version 8.8.0, Build 026R, Built Oct  5 2007 23:31:51
+Copyright (C) 1994-2007, Synplicity Inc.  All Rights Reserved
+Product Version Version 9.0A1
+@N: MF249 |Running in 32-bit mode.
+
+
+RTL optimization done.
+
+Finished RTL optimizations (Time elapsed 0h:00m:00s; Memory used current: 39MB peak: 40MB)
+
+Finished factoring (Time elapsed 0h:00m:00s; Memory used current: 39MB peak: 40MB)
+
+Finished generic timing optimizations - Pass 1 (Time elapsed 0h:00m:00s; Memory used current: 39MB peak: 40MB)
+
+Starting Early Timing Optimization (Time elapsed 0h:00m:00s; Memory used current: 39MB peak: 40MB)
+
+Finished Early Timing Optimization (Time elapsed 0h:00m:00s; Memory used current: 39MB peak: 40MB)
+
+Finished generic timing optimizations - Pass 2 (Time elapsed 0h:00m:00s; Memory used current: 39MB peak: 40MB)
+
+Finished preparing to map (Time elapsed 0h:00m:01s; Memory used current: 40MB peak: 40MB)
+
+Finished technology mapping (Time elapsed 0h:00m:01s; Memory used current: 39MB peak: 40MB)
+
+Finished technology timing optimizations and critical path resynthesis (Time elapsed 0h:00m:01s; Memory used current: 39MB peak: 40MB)
+
+Added 0 Buffers
+Added 0 Cells via replication
+	Added 0 Sequential Cells via replication
+	Added 0 Combinational Cells via replication
+
+Finished restoring hierarchy (Time elapsed 0h:00m:01s; Memory used current: 39MB peak: 40MB)
+Writing Analyst data base C:\Actelprj\DIIF250\synthesis\cnt04dnen.srm
+@N: BN225 |Writing default property annotation file C:\Actelprj\DIIF250\synthesis\cnt04dnen.map.
+Writing EDIF Netlist and constraint files
+Version 9.0A1
+Found clock cnt04dnen|Clock with period 10.00ns 
+
+
+##### START OF TIMING REPORT #####[
+# Timing Report written on Thu Jan 17 09:09:36 2008
+#
+
+
+Top view:               cnt04dnen
+Library name:           PA3
+Operating conditions:   COMWC-2 ( T = 70.0, V = 1.42, P = 1.30, tree_type = balanced_tree )
+Requested Frequency:    100.0 MHz
+Wire load mode:         top
+Wire load model:        proasic3
+Paths requested:        5
+Constraint File(s):    
+@N: MT195 |This timing report estimates place and route data. Please look at the place and route timing report for final timing..
+
+@N: MT197 |Clock constraints cover only FF-to-FF paths associated with the clock..
+
+
+
+Performance Summary 
+*******************
+
+
+Worst slack in design: 5.376
+
+                    Requested     Estimated     Requested     Estimated               Clock        Clock              
+Starting Clock      Frequency     Frequency     Period        Period        Slack     Type         Group              
+----------------------------------------------------------------------------------------------------------------------
+cnt04dnen|Clock     100.0 MHz     216.2 MHz     10.000        4.624         5.376     inferred     Inferred_clkgroup_0
+======================================================================================================================
+
+
+
+
+
+Clock Relationships
+*******************
+
+Clocks                            |    rise  to  rise   |    fall  to  fall   |    rise  to  fall   |    fall  to  rise 
+------------------------------------------------------------------------------------------------------------------------
+Starting         Ending           |  constraint  slack  |  constraint  slack  |  constraint  slack  |  constraint  slack
+------------------------------------------------------------------------------------------------------------------------
+cnt04dnen|Clock  cnt04dnen|Clock  |  10.000      5.376  |  No paths    -      |  No paths    -      |  No paths    -    
+========================================================================================================================
+ Note: 'No paths' indicates there are no paths in the design for that pair of clock edges.
+       'Diff grp' indicates that paths exist but the starting clock and ending clock are in different clock groups.
+
+
+
+Interface Information 
+*********************
+
+		No IO constraint found 
+
+
+
+====================================
+Detailed Report for Clock: cnt04dnen|Clock
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                  Starting                                           Arrival          
+Instance          Reference           Type     Pin     Net           Time        Slack
+                  Clock                                                               
+--------------------------------------------------------------------------------------
+DFN1_Q_0_inst     cnt04dnen|Clock     DFN1     Q       Q_0_net_c     0.550       5.376
+DFN1_Q_1_inst     cnt04dnen|Clock     DFN1     Q       Q_1_net_c     0.550       5.420
+DFN1_Q_2_inst     cnt04dnen|Clock     DFN1     Q       Q_2_net_c     0.550       6.350
+DFN1_Q_3_inst     cnt04dnen|Clock     DFN1     Q       Q_3_net_c     0.550       6.841
+======================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                  Starting                                         Required          
+Instance          Reference           Type     Pin     Net         Time         Slack
+                  Clock                                                              
+-------------------------------------------------------------------------------------
+DFN1_Q_3_inst     cnt04dnen|Clock     DFN1     D       MX2_0_Y     9.598        5.376
+DFN1_Q_2_inst     cnt04dnen|Clock     DFN1     D       MX2_1_Y     9.598        6.001
+DFN1_Q_1_inst     cnt04dnen|Clock     DFN1     D       MX2_2_Y     9.598        6.100
+DFN1_Q_0_inst     cnt04dnen|Clock     DFN1     D       MX2_3_Y     9.598        6.488
+=====================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+    Requested Period:                        10.000
+    - Setup time:                            0.402
+    = Required time:                         9.598
+
+    - Propagation time:                      4.222
+    = Slack (critical) :                     5.376
+
+    Number of logic level(s):                4
+    Starting point:                          DFN1_Q_0_inst / Q
+    Ending point:                            DFN1_Q_3_inst / D
+    The start point is clocked by            cnt04dnen|Clock [rising] on pin CLK
+    The end   point is clocked by            cnt04dnen|Clock [rising] on pin CLK
+
+Instance / Net                Pin      Pin               Arrival     No. of    
+Name                Type      Name     Dir     Delay     Time        Fan Out(s)
+-------------------------------------------------------------------------------
+DFN1_Q_0_inst       DFN1      Q        Out     0.550     0.550       -         
+Q_0_net_c           Net       -        -       0.955     -           5         
+NOR3_0              NOR3      B        In      -         1.506       -         
+NOR3_0              NOR3      Y        Out     0.533     2.039       -         
+NOR3_0_Y            Net       -        -       0.288     -           2         
+AND2A_0             AND2A     B        In      -         2.327       -         
+AND2A_0             AND2A     Y        Out     0.386     2.713       -         
+AND2A_0_Y           Net       -        -       0.240     -           1         
+XOR2_Sum_4_inst     XOR2      A        In      -         2.953       -         
+XOR2_Sum_4_inst     XOR2      Y        Out     0.365     3.317       -         
+Sum_4_net           Net       -        -       0.240     -           1         
+MX2_0               MX2       A        In      -         3.558       -         
+MX2_0               MX2       Y        Out     0.424     3.982       -         
+MX2_0_Y             Net       -        -       0.240     -           1         
+DFN1_Q_3_inst       DFN1      D        In      -         4.222       -         
+===============================================================================
+Total path delay (propagation time + setup) of 4.624 is 2.661(57.5%) logic and 1.964(42.5%) route.
+
+
+
+##### END OF TIMING REPORT #####]
+
+--------------------------------------------------------------------------------
+Report for cell cnt04dnen.def_arch
+  Core Cell usage:
+              cell count     area count*area
+             AND2A     1      1.0        1.0
+               GND     1      0.0        0.0
+               INV     1      1.0        1.0
+               MX2     4      1.0        4.0
+              NOR2     2      1.0        2.0
+              NOR3     1      1.0        1.0
+               OR3     1      1.0        1.0
+               VCC     1      0.0        0.0
+             XNOR2     1      1.0        1.0
+              XOR2     3      1.0        3.0
+
+
+              DFN1     4      1.0        4.0
+                   -----          ----------
+             TOTAL    20                18.0
+
+
+  IO Cell usage:
+              cell count
+             INBUF     7
+            OUTBUF     5
+                   -----
+             TOTAL    12
+
+
+Core Cells         : 18 of 6144 (0%)
+IO Cells           : 12
+
+RAM/ROM Usage Summary
+Block Rams : 0 of 8 (0%)
+
+Mapper successful!
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+# Thu Jan 17 09:09:36 2008
+
+###########################################################]
+
+Total runtime: 00h:00m:03s realtime

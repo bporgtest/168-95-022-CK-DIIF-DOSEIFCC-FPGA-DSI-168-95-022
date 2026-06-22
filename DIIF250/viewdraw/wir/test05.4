@@ -1,0 +1,207 @@
+| Wirelist created using version 5.2.
+V 5.2
+DESIGN_MAY_CONTAIN_RIPPERS__RECOMPILATION_AND_RELINKING_WITH_RIPPER_VERSION_OF_VIEWBASE_REQUIRED
+K No_License_Check test05
+DW test05
+SA @DATETIME=3-8-2012_12:53 
+AS actelcells:inv LEVEL=HARD
+AS actelcells:inv TF=INV.TIM
+AS actelcells:inv PINORDER=A Y
+AP actelcells:inv 1 PINTYPE=IN
+AP actelcells:inv 2 PINTYPE=OUT
+AS actelcells:outbuf IO=OUT
+AS actelcells:outbuf LEVEL=HARD
+AS actelcells:outbuf TF=OUTBUF.TIM
+AS actelcells:outbuf PINORDER=D PAD
+AP actelcells:outbuf 1 PINTYPE=IN
+AP actelcells:outbuf 2 PINTYPE=OUT
+AS actelcells:and2 LEVEL=HARD
+AS actelcells:and2 TF=AND2.TIM
+AS actelcells:and2 PINORDER=A B Y
+AP actelcells:and2 1 PINTYPE=IN
+AP actelcells:and2 2 PINTYPE=IN
+AP actelcells:and2 3 PINTYPE=OUT
+AS actelcells:or2 LEVEL=HARD
+AS actelcells:or2 TF=OR2.TIM
+AS actelcells:or2 PINORDER=A B Y
+AP actelcells:or2 1 PINTYPE=IN
+AP actelcells:or2 2 PINTYPE=IN
+AP actelcells:or2 3 PINTYPE=OUT
+AS sipo14en DEVICE=SIPO14EN
+AS sipo14en VHDLFILE=C:\Actelprj\test05\smartgen\sipo14en\sipo14en.vhd
+AS sipo14en VHDL=SIPO14EN
+AS sipo14en ACCEL=VANTAGE
+AS sipo14en VHDL_IMPORT_IEEE$STDLOGIC_ARITH=PACKGE
+AS sipo14en VHDL_IMPORT_IEEE$STDLOGIC_1164=PACKGE
+AS sipo14en VHDL_IMPORT_IEEE=LIBRARY
+AS sipo14en PINORDER=SHIFTEN SHIFTIN ACLR CLOCK Q[13:0]
+AP sipo14en 1 PINTYPE=IN
+AP sipo14en 1 VHDL_TYPE=STD_LOGIC
+AP sipo14en 2 PINTYPE=IN
+AP sipo14en 2 VHDL_TYPE=STD_LOGIC
+AP sipo14en 3 PINTYPE=IN
+AP sipo14en 3 VHDL_TYPE=STD_LOGIC
+AP sipo14en 4 PINTYPE=IN
+AP sipo14en 4 VHDL_TYPE=STD_LOGIC
+AP sipo14en 5 PINTYPE=OUT
+AP sipo14en 5 VHDL_TYPE=STD_LOGIC_VECTOR
+AS actelcells:inbuf IO=IN
+AS actelcells:inbuf LEVEL=HARD
+AS actelcells:inbuf TF=INBUF.TIM
+AS actelcells:inbuf PINORDER=PAD Y
+AP actelcells:inbuf 1 PINTYPE=IN
+AP actelcells:inbuf 2 PINTYPE=OUT
+AS actelcells:and2a LEVEL=HARD
+AS actelcells:and2a TF=AND2A.TIM
+AS actelcells:and2a PINORDER=A B Y
+AP actelcells:and2a 1 PINTYPE=IN
+AP actelcells:and2a 2 PINTYPE=IN
+AP actelcells:and2a 3 PINTYPE=OUT
+AS lat14 DEVICE=LAT14
+AS lat14 VHDLFILE=C:\Actelprj\test02\smartgen\lat14\lat14.vhd
+AS lat14 VHDL=LAT14
+AS lat14 ACCEL=VANTAGE
+AS lat14 VHDL_IMPORT_IEEE$STDLOGIC_ARITH=PACKGE
+AS lat14 VHDL_IMPORT_IEEE$STDLOGIC_1164=PACKGE
+AS lat14 VHDL_IMPORT_IEEE=LIBRARY
+AS lat14 PINORDER=DATA[13:0] ENABLE ACLR CLOCK Q[13:0]
+AP lat14 1 PINTYPE=IN
+AP lat14 1 VHDL_TYPE=STD_LOGIC_VECTOR
+AP lat14 2 PINTYPE=IN
+AP lat14 2 VHDL_TYPE=STD_LOGIC
+AP lat14 3 PINTYPE=IN
+AP lat14 3 VHDL_TYPE=STD_LOGIC
+AP lat14 4 PINTYPE=IN
+AP lat14 4 VHDL_TYPE=STD_LOGIC
+AP lat14 5 PINTYPE=OUT
+AP lat14 5 VHDL_TYPE=STD_LOGIC_VECTOR
+AS cnt04dnen DEVICE=CNT04DNEN
+AS cnt04dnen VHDLFILE=C:\Actelprj\test05\smartgen\cnt04dnen\cnt04dnen.vhd
+AS cnt04dnen VHDL=CNT04DNEN
+AS cnt04dnen ACCEL=VANTAGE
+AS cnt04dnen VHDL_IMPORT_IEEE$STDLOGIC_ARITH=PACKGE
+AS cnt04dnen VHDL_IMPORT_IEEE$STDLOGIC_1164=PACKGE
+AS cnt04dnen VHDL_IMPORT_IEEE=LIBRARY
+AS cnt04dnen PINORDER=DATA[3:0] ENABLE SLOAD CLOCK Q[3:0] TCNT
+AP cnt04dnen 1 PINTYPE=IN
+AP cnt04dnen 1 VHDL_TYPE=STD_LOGIC_VECTOR
+AP cnt04dnen 2 PINTYPE=IN
+AP cnt04dnen 2 VHDL_TYPE=STD_LOGIC
+AP cnt04dnen 3 PINTYPE=IN
+AP cnt04dnen 3 VHDL_TYPE=STD_LOGIC
+AP cnt04dnen 4 PINTYPE=IN
+AP cnt04dnen 4 VHDL_TYPE=STD_LOGIC
+AP cnt04dnen 5 PINTYPE=OUT
+AP cnt04dnen 5 VHDL_TYPE=STD_LOGIC_VECTOR
+AP cnt04dnen 6 PINTYPE=OUT
+AP cnt04dnen 6 VHDL_TYPE=STD_LOGIC
+AN ASYINT[13:0] VLBUSISONSHEET=4
+AN ASYMM[13:0] VLBUSISONSHEET=4
+AN O,O,O,I VLBUSISONSHEET=4
+AN O,O,I,I VLBUSISONSHEET=4
+AN ASNULL[3:0] VLBUSISONSHEET=4
+AN ASNULL[3:0] VLBUSISONSHEET=4
+AN BCNT[3:0] VLBUSISONSHEET=4
+G VDD
+G GND
+M actelcells:inv $4I104
+I $4I104 actelcells:inv ASYMM0 $4N115 
+M actelcells:outbuf $4I105
+I $4I105 actelcells:outbuf $4N115 ASYM1 
+M actelcells:outbuf $4I106
+I $4I106 actelcells:outbuf $4N116 ASYM2 
+M actelcells:outbuf $4I107
+I $4I107 actelcells:outbuf $4N123 ASYM9 
+M actelcells:outbuf $4I108
+I $4I108 actelcells:outbuf $4N122 ASYM8 
+M actelcells:outbuf $4I109
+I $4I109 actelcells:outbuf $4N121 ASYM7 
+M actelcells:outbuf $4I110
+I $4I110 actelcells:outbuf $4N120 ASYM6 
+M actelcells:outbuf $4I111
+I $4I111 actelcells:outbuf $4N119 ASYM5 
+M actelcells:outbuf $4I112
+I $4I112 actelcells:outbuf $4N118 ASYM4 
+M actelcells:outbuf $4I113
+I $4I113 actelcells:outbuf $4N124 ASYM10 
+M actelcells:outbuf $4I114
+I $4I114 actelcells:outbuf $4N117 ASYM3 
+M actelcells:inv $4I125
+I $4I125 actelcells:inv ASYMM9 $4N124 
+M actelcells:inv $4I126
+I $4I126 actelcells:inv ASYMM8 $4N123 
+M actelcells:inv $4I127
+I $4I127 actelcells:inv ASYMM7 $4N122 
+M actelcells:inv $4I128
+I $4I128 actelcells:inv ASYMM5 $4N120 
+M actelcells:inv $4I129
+I $4I129 actelcells:inv ASYMM6 $4N121 
+M actelcells:inv $4I130
+I $4I130 actelcells:inv ASYMM4 $4N119 
+M actelcells:inv $4I131
+I $4I131 actelcells:inv ASYMM3 $4N118 
+M actelcells:inv $4I132
+I $4I132 actelcells:inv ASYMM2 $4N117 
+M actelcells:inv $4I133
+I $4I133 actelcells:inv ASYMM1 $4N116 
+M actelcells:and2 $4I14
+I $4I14 actelcells:and2 CNT_BEN3 FIRST3 $4N9 
+M actelcells:or2 $4I52
+I $4I52 actelcells:or2 CNT_BEN4 CNT_BEN3 $4N59 
+M actelcells:or2 $4I53
+I $4I53 actelcells:or2 CNT_BEN2 CNT_BEN1 $4N61 
+M actelcells:and2 $4I15
+I $4I15 actelcells:and2 CNT_BEN2 FIRST2 $4N10 
+M actelcells:and2 $4I13
+I $4I13 actelcells:and2 CNT_BEN4 FIRST4 $4N8 
+M actelcells:and2 $4I16
+I $4I16 actelcells:and2 CNT_BEN1 FIRST1 $4N11 
+M actelcells:or2 $4I24
+I $4I24 actelcells:or2 $4N11 $4N10 $4N6 
+M actelcells:or2 $4I25
+I $4I25 actelcells:or2 $4N9 $4N8 $4N7 
+M sipo14en $4I36
+I $4I36 sipo14en $4N347 VDD ASY_CLR CLK_FAST ASYINT[13:0] 
+M actelcells:or2 $4I54
+I $4I54 actelcells:or2 $4N59 $4N61 ALL_B 
+M actelcells:inbuf $4I217
+I $4I217 actelcells:inbuf AA3 $4N232 
+M actelcells:inbuf $4I220
+I $4I220 actelcells:inbuf AA0 $4N238 
+M actelcells:inbuf $4I219
+I $4I219 actelcells:inbuf AA1 $4N236 
+M actelcells:inbuf $4I218
+I $4I218 actelcells:inbuf AA2 $4N234 
+M actelcells:inv $4I237
+I $4I237 actelcells:inv $4N238 ASNULL0 
+M actelcells:inv $4I233
+I $4I233 actelcells:inv $4N234 ASNULL2 
+M actelcells:inv $4I231
+I $4I231 actelcells:inv $4N232 ASNULL3 
+M actelcells:inv $4I235
+I $4I235 actelcells:inv $4N236 ASNULL1 
+M actelcells:or2 $4I26
+I $4I26 actelcells:or2 $4N6 $4N7 FIRST_CNT 
+M actelcells:and2a $4I247
+I $4I247 actelcells:and2a TCNUL $4N352 $4N344 
+M actelcells:or2 $4I351
+I $4I351 actelcells:or2 ASY_CLR $4N352 $4N356 
+M actelcells:and2 $4I251
+I $4I251 actelcells:and2 TCNUL $4N352 ASYM_CNT 
+M actelcells:and2 $4I361
+I $4I361 actelcells:and2 ASYM_GATE FIRST_CNT $4N324 
+M actelcells:and2 $4I362
+I $4I362 actelcells:and2 ASY_LAST ASY_FIRST ASYM_GATE 
+M actelcells:and2 $4I369
+I $4I369 actelcells:and2 $4N370 $4N324 $4N352 
+M lat14 $4I37
+I $4I37 lat14 ASYINT[13:0] VDD GND ASY_LAT ASYMM[13:0] 
+M cnt04dnen $4I323
+I $4I323 cnt04dnen O,O,I,I $4N324 $4N356 CLK_FAST ? $4N370 
+M cnt04dnen $4I64
+I $4I64 cnt04dnen O,O,O,I ALL_B O CLK_FAST BCNT[3:0] ? 
+M actelcells:or2 $4I335
+I $4I335 actelcells:or2 ASYM_CNT PRST4 $4N347 
+M cnt04dnen $4I230
+I $4I230 cnt04dnen ASNULL[3:0] $4N344 ASY_CLR CLK_FAST ? TCNUL 
+EW

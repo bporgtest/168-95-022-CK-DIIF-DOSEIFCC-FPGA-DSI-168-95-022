@@ -1,0 +1,136 @@
+| Wirelist created using version 5.2.
+V 5.2
+DESIGN_MAY_CONTAIN_RIPPERS__RECOMPILATION_AND_RELINKING_WITH_RIPPER_VERSION_OF_VIEWBASE_REQUIRED
+K No_License_Check test05
+DW test05
+SA @DATETIME=3-8-2012_12:53 
+AS actelcells:and2 LEVEL=HARD
+AS actelcells:and2 TF=AND2.TIM
+AS actelcells:and2 PINORDER=A B Y
+AP actelcells:and2 1 PINTYPE=IN
+AP actelcells:and2 2 PINTYPE=IN
+AP actelcells:and2 3 PINTYPE=OUT
+AS actelcells:or3 LEVEL=HARD
+AS actelcells:or3 TF=OR3.TIM
+AS actelcells:or3 PINORDER=A B C Y
+AP actelcells:or3 1 PINTYPE=IN
+AP actelcells:or3 2 PINTYPE=IN
+AP actelcells:or3 3 PINTYPE=IN
+AP actelcells:or3 4 PINTYPE=OUT
+AS actelcells:or2 LEVEL=HARD
+AS actelcells:or2 TF=OR2.TIM
+AS actelcells:or2 PINORDER=A B Y
+AP actelcells:or2 1 PINTYPE=IN
+AP actelcells:or2 2 PINTYPE=IN
+AP actelcells:or2 3 PINTYPE=OUT
+AS sipo20en DEVICE=SIPO20EN
+AS sipo20en VHDLFILE=C:\Actelprj\test06\smartgen\sipo20en\sipo20en.vhd
+AS sipo20en VHDL=SIPO20EN
+AS sipo20en ACCEL=VANTAGE
+AS sipo20en VHDL_IMPORT_IEEE$STDLOGIC_ARITH=PACKGE
+AS sipo20en VHDL_IMPORT_IEEE$STDLOGIC_1164=PACKGE
+AS sipo20en VHDL_IMPORT_IEEE=LIBRARY
+AS sipo20en PINORDER=SHIFTEN SHIFTIN ACLR CLOCK Q[19:0]
+AP sipo20en 1 PINTYPE=IN
+AP sipo20en 1 VHDL_TYPE=STD_LOGIC
+AP sipo20en 2 PINTYPE=IN
+AP sipo20en 2 VHDL_TYPE=STD_LOGIC
+AP sipo20en 3 PINTYPE=IN
+AP sipo20en 3 VHDL_TYPE=STD_LOGIC
+AP sipo20en 4 PINTYPE=IN
+AP sipo20en 4 VHDL_TYPE=STD_LOGIC
+AP sipo20en 5 PINTYPE=OUT
+AP sipo20en 5 VHDL_TYPE=STD_LOGIC_VECTOR
+AS actelcells:inv LEVEL=HARD
+AS actelcells:inv TF=INV.TIM
+AS actelcells:inv PINORDER=A Y
+AP actelcells:inv 1 PINTYPE=IN
+AP actelcells:inv 2 PINTYPE=OUT
+AS actelcells:and3 LEVEL=HARD
+AS actelcells:and3 TF=AND3.TIM
+AS actelcells:and3 PINORDER=A B C Y
+AP actelcells:and3 1 PINTYPE=IN
+AP actelcells:and3 2 PINTYPE=IN
+AP actelcells:and3 3 PINTYPE=IN
+AP actelcells:and3 4 PINTYPE=OUT
+AS actelcells:and2a LEVEL=HARD
+AS actelcells:and2a TF=AND2A.TIM
+AS actelcells:and2a PINORDER=A B Y
+AP actelcells:and2a 1 PINTYPE=IN
+AP actelcells:and2a 2 PINTYPE=IN
+AP actelcells:and2a 3 PINTYPE=OUT
+AS actelcells:outbuf IO=OUT
+AS actelcells:outbuf LEVEL=HARD
+AS actelcells:outbuf TF=OUTBUF.TIM
+AS actelcells:outbuf PINORDER=D PAD
+AP actelcells:outbuf 1 PINTYPE=IN
+AP actelcells:outbuf 2 PINTYPE=OUT
+AS actelcells:and3a LEVEL=HARD
+AS actelcells:and3a TF=AND3A.TIM
+AS actelcells:and3a PINORDER=A B C Y
+AP actelcells:and3a 1 PINTYPE=IN
+AP actelcells:and3a 2 PINTYPE=IN
+AP actelcells:and3a 3 PINTYPE=IN
+AP actelcells:and3a 4 PINTYPE=OUT
+AN PBQ[19:0] VLBUSISONSHEET=9
+M actelcells:and2 $9I428
+I $9I428 actelcells:and2 WAIT2CYC $9N419 $9N291 
+M actelcells:or3 $9I410
+I $9I410 actelcells:or3 $9N416 TS7BAD TS9BAD $9N419 
+M actelcells:or3 $9I411
+I $9I411 actelcells:or3 TS1BAD TS3BAD TS5BAD $9N416 
+M actelcells:or2 $9I407
+I $9I407 actelcells:or2 $9N406 RST12 SEQCLR 
+M actelcells:and2 $9I338
+I $9I338 actelcells:and2 $9N349 PBST0 $9N363 
+M actelcells:and2 $9I341
+I $9I341 actelcells:and2 PBST3 $9N344 $9N339 
+M actelcells:and2 $9I345
+I $9I345 actelcells:and2 PBDB2 PBDB1 $9N344 
+M sipo20en $9I352
+I $9I352 sipo20en $9N364 I SEQCLR G240ENR PBQ[19:0] 
+M actelcells:inv $9I354
+I $9I354 actelcells:inv PBQ0 PBST0 
+M actelcells:and3 $9I357
+I $9I357 actelcells:and3 $9N349 PBST1 RLY_OK $9N362 
+M actelcells:and2a $9I358
+I $9I358 actelcells:and2a PBQ8 PBQ0 PBST1 
+M actelcells:or3 $9I360
+I $9I360 actelcells:or3 $9N359 $9N339 O $9N342 
+M actelcells:or3 $9I361
+I $9I361 actelcells:or3 $9N363 $9N362 $9N342 $9N364 
+M actelcells:and2a $9I365
+I $9I365 actelcells:and2a PBQ9 PBQ8 PBST2 
+M actelcells:and2 $9I368
+I $9I368 actelcells:and2 PBST2 $9N344 $9N359 
+M actelcells:outbuf $9I299
+I $9I299 actelcells:outbuf $9N264 TEST_G_LED 
+M actelcells:outbuf $9I297
+I $9I297 actelcells:outbuf $9N265 TEST_Y_LED 
+M actelcells:or3 $9I281
+I $9I281 actelcells:or3 PBST3 TSQ10 PRST9 LED_G 
+M actelcells:and2a $9I355
+I $9I355 actelcells:and2a PBDB1 PBDB2 $9N349 
+M actelcells:inv $9I276
+I $9I276 actelcells:inv LED_BLN $9N277 
+M actelcells:and3a $9I262
+I $9I262 actelcells:and3a LED_G LED_ON $9N271 $9N265 
+M actelcells:and2a $9I366
+I $9I366 actelcells:and2a PBQ13 PBQ9 PBST3 
+M actelcells:and2a $9I394
+I $9I394 actelcells:and2a RLY_OK PBST1 $9N436 
+M actelcells:or3 $9I397
+I $9I397 actelcells:or3 PBST2 TSQ10 $9N291 $9N398 
+M actelcells:or2 $9I273
+I $9I273 actelcells:or2 $9N277 G240SQ $9N271 
+M actelcells:or3 $9I279
+I $9I279 actelcells:or3 PBST2 PBST3 O LED_BLN 
+M actelcells:inv $9I387
+I $9I387 actelcells:inv PBDB2 $9N406 
+M actelcells:or3 $9I280
+I $9I280 actelcells:or3 $9N434 PBST3 $9N398 LED_ON 
+M actelcells:or3 $9I433
+I $9I433 actelcells:or3 PRST9 PRST8 $9N436 $9N434 
+M actelcells:and3 $9I263
+I $9I263 actelcells:and3 LED_G LED_ON $9N271 $9N264 
+EW
